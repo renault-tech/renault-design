@@ -1,0 +1,209 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "voltar-ao-topo",
+  "nome_pt": "Voltar ao topo",
+  "nome_en": "Back to top",
+  "tipo": "componente",
+  "categoria": "acoes",
+  "camada": "A",
+  "origem": "pdf-base",
+  "sinonimos": [
+    "seta para subir",
+    "scroll to top"
+  ],
+  "descricao": "Botão que leva ao início da página após rolar.",
+  "quando_usar": [
+    "páginas longas"
+  ],
+  "prompt_curto": "Adicione Voltar ao topo (Back to top) ao site: botão que leva ao início da página após rolar. Use quando precisar páginas longas. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [
+    {
+      "nome": "WAI-ARIA Authoring Practices",
+      "url": "https://www.w3.org/WAI/ARIA/apg/about/introduction/",
+      "papel": "normativa",
+      "conferido_em": "2026-12-14"
+    },
+    {
+      "nome": "WCAG 2.2",
+      "url": "https://www.w3.org/TR/wcag/",
+      "papel": "normativa",
+      "conferido_em": "2026-12-14"
+    }
+  ],
+  "status_editorial": "revisado",
+  "atualizado_em": "2026-12-14",
+  "especializacaoDe": "botao-flutuante",
+  "parecidos": [
+    {
+      "id": "botao-flutuante",
+      "diferenca": "Voltar ao topo só rola a página; o FAB dispara a ação principal do contexto."
+    },
+    {
+      "id": "widget-de-chat",
+      "diferenca": "O chat abre um painel de conversa; Voltar ao topo apenas rola para o início."
+    }
+  ],
+  "combina_com": [
+    "cabecalho-fixo",
+    "rodape-completo",
+    "widget-de-chat"
+  ],
+  "termos_de_busca": [
+    "seta para voltar ao início da página",
+    "subir a página",
+    "scroll to top"
+  ],
+  "quando_evitar": [
+    "páginas curtas que cabem em uma tela",
+    "quando o cabeçalho fixo já leva ao topo"
+  ],
+  "anatomia": [
+    "botão circular ou arredondado",
+    "ícone de seta para cima",
+    "rótulo acessível"
+  ],
+  "variantes": [
+    {
+      "id": "circular",
+      "nome": "Circular com seta"
+    },
+    {
+      "id": "pilula",
+      "nome": "Pílula com texto"
+    },
+    {
+      "id": "discreto",
+      "nome": "Discreto só ícone"
+    }
+  ],
+  "estados": [
+    "oculto",
+    "visível",
+    "hover",
+    "foco",
+    "pressionado"
+  ],
+  "comportamento": [
+    "aparece após rolar cerca de 300 px",
+    "ao clicar, rola suavemente ao topo",
+    "após chegar ao topo, volta a ficar oculto"
+  ],
+  "responsividade": [
+    "manter 16 a 24 px das bordas no celular",
+    "não cobrir o botão de chat ou a navegação inferior"
+  ],
+  "acessibilidade": {
+    "teclado": [
+      "alcançável por Tab",
+      "Enter e Espaço ativam"
+    ],
+    "foco": [
+      "anel de foco visível",
+      "levar o foco ao início do conteúdo após ativar"
+    ],
+    "nome_acessivel": "Voltar ao topo da página"
+  },
+  "movimento": {
+    "descricao": "rolagem suave de 300 a 500 ms",
+    "movimento_reduzido": "rolar instantaneamente, sem animação"
+  },
+  "propriedades": {
+    "posicao": {
+      "modos": [
+        "fixo",
+        "absoluto"
+      ],
+      "ancoras": [
+        "base-esq",
+        "base-centro",
+        "base-dir"
+      ]
+    },
+    "campos": [
+      {
+        "chave": "variante",
+        "rotulo": "Variante",
+        "tipo": "opcao",
+        "padrao": "circular",
+        "opcoes": [
+          "circular",
+          "pilula",
+          "discreto"
+        ]
+      },
+      {
+        "chave": "texto",
+        "rotulo": "Texto",
+        "tipo": "texto",
+        "padrao": "Topo"
+      },
+      {
+        "chave": "cor_fundo",
+        "rotulo": "Cor de fundo",
+        "tipo": "cor",
+        "padrao": "#1f2937"
+      },
+      {
+        "chave": "cor_icone",
+        "rotulo": "Cor do ícone",
+        "tipo": "cor",
+        "padrao": "#ffffff"
+      },
+      {
+        "chave": "tamanho",
+        "rotulo": "Tamanho",
+        "tipo": "numero",
+        "padrao": 48,
+        "min": 32,
+        "max": 72,
+        "passo": 2,
+        "unidade": "px"
+      },
+      {
+        "chave": "raio",
+        "rotulo": "Raio da borda",
+        "tipo": "numero",
+        "padrao": 999,
+        "min": 0,
+        "max": 999,
+        "passo": 1,
+        "unidade": "px"
+      },
+      {
+        "chave": "distancia_borda",
+        "rotulo": "Distância da borda",
+        "tipo": "numero",
+        "padrao": 24,
+        "min": 8,
+        "max": 64,
+        "passo": 4,
+        "unidade": "px"
+      },
+      {
+        "chave": "aparece_apos",
+        "rotulo": "Aparece após rolar",
+        "tipo": "numero",
+        "padrao": 300,
+        "min": 100,
+        "max": 1200,
+        "passo": 50,
+        "unidade": "px"
+      },
+      {
+        "chave": "duracao",
+        "rotulo": "Duração da rolagem",
+        "tipo": "numero",
+        "padrao": 400,
+        "min": 0,
+        "max": 1000,
+        "passo": 50,
+        "unidade": "ms"
+      }
+    ]
+  },
+  "previa": {
+    "tipo": "css",
+    "texto_alternativo": "Botão circular escuro com seta para cima no canto inferior direito de uma página"
+  },
+  "prompt_completo": "Adicione um botão 'Voltar ao topo' fixo no canto inferior direito, a 24 px das bordas. Círculo de 48 px, fundo escuro, seta branca. Ele fica oculto e aparece com fade depois de rolar 300 px. Ao clicar, rola suavemente ao topo em 400 ms e move o foco para o início do conteúdo. Estados: hover, foco visível e pressionado. No celular, não cobrir a navegação inferior nem o chat. Respeite prefers-reduced-motion (rolagem instantânea). Nome acessível: 'Voltar ao topo da página'. Alvo de toque mínimo de 44 px."
+}

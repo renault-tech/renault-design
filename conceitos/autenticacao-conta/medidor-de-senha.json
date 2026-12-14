@@ -1,0 +1,21 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "medidor-de-senha",
+  "nome_pt": "Medidor de força da senha",
+  "nome_en": "Password strength meter",
+  "tipo": "componente",
+  "categoria": "autenticacao-conta",
+  "camada": "B",
+  "origem": "banco-lacuna",
+  "sinonimos": [
+    "força da senha"
+  ],
+  "descricao": "Indicador da robustez da senha digitada.",
+  "quando_usar": [
+    "criação de senha"
+  ],
+  "prompt_curto": "Adicione Medidor de força da senha (Password strength meter) ao site: indicador da robustez da senha digitada. Use quando precisar criação de senha. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "popover",
+  "nome_pt": "Popover",
+  "nome_en": "Popover",
+  "tipo": "componente",
+  "categoria": "sobreposicoes",
+  "camada": "B",
+  "origem": "pdf-base",
+  "sinonimos": [
+    "balão com conteúdo",
+    "painel flutuante"
+  ],
+  "descricao": "Painel flutuante ancorado a um elemento, com conteúdo interativo.",
+  "quando_usar": [
+    "opções extras sem sair da página"
+  ],
+  "prompt_curto": "Adicione Popover (Popover) ao site: painel flutuante ancorado a um elemento, com conteúdo interativo. Use quando precisar opções extras sem sair da página. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14",
+  "parecidos": [
+    {
+      "id": "tooltip",
+      "diferenca": "Tooltip só mostra texto curto; popover aceita conteúdo e interação."
+    },
+    {
+      "id": "cartao-de-hover",
+      "diferenca": "Popover abre por clique; o cartão de hover abre ao passar o mouse e é só prévia."
+    }
+  ]
+}

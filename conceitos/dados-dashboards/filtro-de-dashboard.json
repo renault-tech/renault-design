@@ -1,0 +1,21 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "filtro-de-dashboard",
+  "nome_pt": "Filtros de dashboard",
+  "nome_en": "Dashboard filters",
+  "tipo": "componente",
+  "categoria": "dados-dashboards",
+  "camada": "B",
+  "origem": "banco-lacuna",
+  "sinonimos": [
+    "filtro de período"
+  ],
+  "descricao": "Barra de filtros que afeta todos os gráficos.",
+  "quando_usar": [
+    "dashboards"
+  ],
+  "prompt_curto": "Adicione Filtros de dashboard (Dashboard filters) ao site: barra de filtros que afeta todos os gráficos. Use quando precisar dashboards. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

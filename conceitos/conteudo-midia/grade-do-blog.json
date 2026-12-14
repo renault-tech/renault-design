@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "grade-do-blog",
+  "nome_pt": "Grade do blog",
+  "nome_en": "Blog grid",
+  "tipo": "bloco",
+  "categoria": "conteudo-midia",
+  "camada": "B",
+  "origem": "pdf-base",
+  "sinonimos": [
+    "artigos",
+    "posts recentes"
+  ],
+  "descricao": "Cards de artigos com imagem e resumo.",
+  "quando_usar": [
+    "listar conteúdos"
+  ],
+  "prompt_curto": "Adicione Grade do blog (Blog grid) ao site: cards de artigos com imagem e resumo. Use quando precisar listar conteúdos. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

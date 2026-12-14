@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "spinner",
+  "nome_pt": "Indicador de carregamento",
+  "nome_en": "Spinner",
+  "tipo": "estado",
+  "categoria": "feedback-estados",
+  "camada": "B",
+  "origem": "pdf-base",
+  "sinonimos": [
+    "loading",
+    "roda girando"
+  ],
+  "descricao": "Ícone girando que indica espera de duração incerta.",
+  "quando_usar": [
+    "esperas curtas sem previsão"
+  ],
+  "prompt_curto": "Adicione Indicador de carregamento (Spinner) ao site: ícone girando que indica espera de duração incerta. Use quando precisar esperas curtas sem previsão. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14",
+  "parecidos": [
+    {
+      "id": "skeleton",
+      "diferenca": "Spinner indica espera genérica; o esqueleto mostra a forma do conteúdo que vem."
+    },
+    {
+      "id": "barra-de-progresso",
+      "diferenca": "Spinner não informa quanto falta; a barra mostra a porcentagem."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "upload-de-arquivo",
+  "nome_pt": "Envio de arquivo",
+  "nome_en": "File upload",
+  "tipo": "componente",
+  "categoria": "formularios-entrada",
+  "camada": "B",
+  "origem": "pdf-base",
+  "sinonimos": [
+    "upload",
+    "arrastar arquivo"
+  ],
+  "descricao": "Área para escolher ou soltar arquivos.",
+  "quando_usar": [
+    "anexar documentos e imagens"
+  ],
+  "prompt_curto": "Adicione Envio de arquivo (File upload) ao site: área para escolher ou soltar arquivos. Use quando precisar anexar documentos e imagens. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

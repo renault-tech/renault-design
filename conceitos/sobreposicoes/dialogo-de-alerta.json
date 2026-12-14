@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "dialogo-de-alerta",
+  "nome_pt": "Diálogo de alerta",
+  "nome_en": "Alert dialog",
+  "tipo": "componente",
+  "categoria": "sobreposicoes",
+  "camada": "B",
+  "origem": "pdf-base",
+  "sinonimos": [
+    "confirmação",
+    "confirmar exclusão"
+  ],
+  "descricao": "Modal curto que pede confirmação de ação importante.",
+  "quando_usar": [
+    "ações destrutivas"
+  ],
+  "prompt_curto": "Adicione Diálogo de alerta (Alert dialog) ao site: modal curto que pede confirmação de ação importante. Use quando precisar ações destrutivas. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14",
+  "especializacaoDe": "modal",
+  "parecidos": [
+    {
+      "id": "modal",
+      "diferenca": "Modal é qualquer janela sobre a página; o diálogo de alerta é curto e pede confirmação."
+    }
+  ]
+}

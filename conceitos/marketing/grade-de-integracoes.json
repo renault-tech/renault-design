@@ -1,0 +1,21 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "grade-de-integracoes",
+  "nome_pt": "Grade de integrações",
+  "nome_en": "Integrations grid",
+  "tipo": "bloco",
+  "categoria": "marketing",
+  "camada": "B",
+  "origem": "pdf-base",
+  "sinonimos": [
+    "apps conectados"
+  ],
+  "descricao": "Logos e nomes de ferramentas compatíveis.",
+  "quando_usar": [
+    "mostrar compatibilidade"
+  ],
+  "prompt_curto": "Adicione Grade de integrações (Integrations grid) ao site: logos e nomes de ferramentas compatíveis. Use quando precisar mostrar compatibilidade. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

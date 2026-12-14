@@ -1,0 +1,21 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "seletor-de-periodo",
+  "nome_pt": "Seletor de período",
+  "nome_en": "Date range picker",
+  "tipo": "componente",
+  "categoria": "formularios-entrada",
+  "camada": "B",
+  "origem": "pdf-base",
+  "sinonimos": [
+    "intervalo de datas"
+  ],
+  "descricao": "Escolhe data inicial e final em um calendário.",
+  "quando_usar": [
+    "relatórios e reservas"
+  ],
+  "prompt_curto": "Adicione Seletor de período (Date range picker) ao site: escolhe data inicial e final em um calendário. Use quando precisar relatórios e reservas. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

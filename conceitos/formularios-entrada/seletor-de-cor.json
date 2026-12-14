@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "seletor-de-cor",
+  "nome_pt": "Seletor de cor",
+  "nome_en": "Color picker",
+  "tipo": "componente",
+  "categoria": "formularios-entrada",
+  "camada": "B",
+  "origem": "pdf-base",
+  "sinonimos": [
+    "paleta",
+    "escolher cor"
+  ],
+  "descricao": "Controle para escolher uma cor.",
+  "quando_usar": [
+    "personalização visual"
+  ],
+  "prompt_curto": "Adicione Seletor de cor (Color picker) ao site: controle para escolher uma cor. Use quando precisar personalização visual. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

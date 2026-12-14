@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "arrastar-e-soltar",
+  "nome_pt": "Arrastar e soltar",
+  "nome_en": "Drag and drop",
+  "tipo": "padrao",
+  "categoria": "formularios-entrada",
+  "camada": "B",
+  "origem": "pdf-base",
+  "sinonimos": [
+    "reordenar",
+    "drag"
+  ],
+  "descricao": "Mover itens arrastando-os com o mouse ou toque.",
+  "quando_usar": [
+    "reordenar e organizar"
+  ],
+  "prompt_curto": "Adicione Arrastar e soltar (Drag and drop) ao site: mover itens arrastando-os com o mouse ou toque. Use quando precisar reordenar e organizar. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

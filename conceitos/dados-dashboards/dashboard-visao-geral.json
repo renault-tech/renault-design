@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "dashboard-visao-geral",
+  "nome_pt": "Painel de visão geral",
+  "nome_en": "Overview dashboard",
+  "tipo": "pagina",
+  "categoria": "dados-dashboards",
+  "camada": "B",
+  "origem": "banco-lacuna",
+  "sinonimos": [
+    "dashboard",
+    "home do app"
+  ],
+  "descricao": "Página com KPIs, gráficos e lista recente.",
+  "quando_usar": [
+    "resumo de um negócio"
+  ],
+  "prompt_curto": "Adicione Painel de visão geral (Overview dashboard) ao site: página com KPIs, gráficos e lista recente. Use quando precisar resumo de um negócio. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

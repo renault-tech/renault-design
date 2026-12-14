@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "barra-de-anuncio",
+  "nome_pt": "Barra de anúncio",
+  "nome_en": "Announcement bar",
+  "tipo": "bloco",
+  "categoria": "marketing",
+  "camada": "B",
+  "origem": "pdf-base",
+  "sinonimos": [
+    "faixa no topo",
+    "promo bar"
+  ],
+  "descricao": "Faixa fina no topo com aviso ou oferta.",
+  "quando_usar": [
+    "promoções e avisos globais"
+  ],
+  "prompt_curto": "Adicione Barra de anúncio (Announcement bar) ao site: faixa fina no topo com aviso ou oferta. Use quando precisar promoções e avisos globais. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14",
+  "especializacaoDe": "alerta-banner",
+  "parecidos": [
+    {
+      "id": "alerta-banner",
+      "diferenca": "O alerta aparece dentro do conteúdo; a barra de anúncio fica no topo do site."
+    }
+  ]
+}

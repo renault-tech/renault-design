@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "paineis-redimensionaveis",
+  "nome_pt": "Painéis redimensionáveis",
+  "nome_en": "Resizable panels",
+  "tipo": "layout",
+  "categoria": "fundamentos-layout",
+  "camada": "B",
+  "origem": "pdf-base",
+  "sinonimos": [
+    "divisor arrastável",
+    "split pane"
+  ],
+  "descricao": "Áreas separadas por divisor que se ajusta arrastando.",
+  "quando_usar": [
+    "editores e ferramentas"
+  ],
+  "prompt_curto": "Adicione Painéis redimensionáveis (Resizable panels) ao site: áreas separadas por divisor que se ajusta arrastando. Use quando precisar editores e ferramentas. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

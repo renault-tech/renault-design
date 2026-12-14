@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "grupo-de-avatares",
+  "nome_pt": "Grupo de avatares",
+  "nome_en": "Avatar group",
+  "tipo": "componente",
+  "categoria": "conteudo-midia",
+  "camada": "B",
+  "origem": "pdf-base",
+  "sinonimos": [
+    "pilha de avatares",
+    "participantes"
+  ],
+  "descricao": "Avatares sobrepostos mostrando várias pessoas.",
+  "quando_usar": [
+    "equipes e participantes"
+  ],
+  "prompt_curto": "Adicione Grupo de avatares (Avatar group) ao site: avatares sobrepostos mostrando várias pessoas. Use quando precisar equipes e participantes. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

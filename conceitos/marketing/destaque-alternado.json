@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "destaque-alternado",
+  "nome_pt": "Destaque alternado",
+  "nome_en": "Alternating feature",
+  "tipo": "bloco",
+  "categoria": "marketing",
+  "camada": "B",
+  "origem": "pdf-base",
+  "sinonimos": [
+    "zigue-zague",
+    "texto e imagem"
+  ],
+  "descricao": "Linhas que alternam imagem à esquerda e à direita.",
+  "quando_usar": [
+    "explicar recursos em detalhe"
+  ],
+  "prompt_curto": "Adicione Destaque alternado (Alternating feature) ao site: linhas que alternam imagem à esquerda e à direita. Use quando precisar explicar recursos em detalhe. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

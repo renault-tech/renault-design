@@ -1,0 +1,27 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "checkout",
+  "nome_pt": "Checkout",
+  "nome_en": "Checkout",
+  "tipo": "fluxo",
+  "categoria": "comercio",
+  "camada": "B",
+  "origem": "pdf-base",
+  "sinonimos": [
+    "finalizar compra",
+    "pagamento"
+  ],
+  "descricao": "Fluxo de endereço, entrega e pagamento.",
+  "quando_usar": [
+    "concluir compras"
+  ],
+  "prompt_curto": "Adicione Checkout (Checkout) ao site: fluxo de endereço, entrega e pagamento. Use quando precisar concluir compras. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14",
+  "combina_com": [
+    "resumo-do-pedido",
+    "pagamento-pix",
+    "campo-de-cep"
+  ]
+}

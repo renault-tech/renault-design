@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "sidebar",
+  "nome_pt": "Menu lateral",
+  "nome_en": "Sidebar",
+  "tipo": "componente",
+  "categoria": "navegacao",
+  "camada": "B",
+  "origem": "pdf-base",
+  "sinonimos": [
+    "barra lateral",
+    "menu na lateral"
+  ],
+  "descricao": "Coluna lateral com navegação persistente.",
+  "quando_usar": [
+    "painéis e apps com muitas seções"
+  ],
+  "prompt_curto": "Adicione Menu lateral (Sidebar) ao site: coluna lateral com navegação persistente. Use quando precisar painéis e apps com muitas seções. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14",
+  "parecidos": [
+    {
+      "id": "trilho-de-navegacao",
+      "diferenca": "Sidebar tem ícones e texto; o trilho é estreito e só mostra ícones."
+    }
+  ]
+}

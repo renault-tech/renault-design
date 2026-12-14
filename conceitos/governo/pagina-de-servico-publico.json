@@ -1,0 +1,21 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "pagina-de-servico-publico",
+  "nome_pt": "Página de serviço público",
+  "nome_en": "Public service page",
+  "tipo": "pagina",
+  "categoria": "governo",
+  "camada": "B",
+  "origem": "banco-lacuna",
+  "sinonimos": [
+    "carta de serviços"
+  ],
+  "descricao": "Página que explica um serviço, quem pode usar e como pedir.",
+  "quando_usar": [
+    "governo e instituições"
+  ],
+  "prompt_curto": "Adicione Página de serviço público (Public service page) ao site: página que explica um serviço, quem pode usar e como pedir. Use quando precisar governo e instituições. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

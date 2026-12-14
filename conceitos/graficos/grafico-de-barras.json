@@ -1,0 +1,21 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "grafico-de-barras",
+  "nome_pt": "Gráfico de barras",
+  "nome_en": "Bar chart",
+  "tipo": "componente",
+  "categoria": "graficos",
+  "camada": "B",
+  "origem": "banco-lacuna",
+  "sinonimos": [
+    "comparação por categoria"
+  ],
+  "descricao": "Barras que comparam valores entre categorias.",
+  "quando_usar": [
+    "comparações"
+  ],
+  "prompt_curto": "Adicione Gráfico de barras (Bar chart) ao site: barras que comparam valores entre categorias. Use quando precisar comparações. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

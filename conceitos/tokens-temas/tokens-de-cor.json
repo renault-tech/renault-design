@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "tokens-de-cor",
+  "nome_pt": "Tokens de cor",
+  "nome_en": "Color tokens",
+  "tipo": "token",
+  "categoria": "tokens-temas",
+  "camada": "B",
+  "origem": "banco-lacuna",
+  "sinonimos": [
+    "variáveis de cor",
+    "paleta"
+  ],
+  "descricao": "Nomes semânticos para cores usadas na interface.",
+  "quando_usar": [
+    "manter coerência visual"
+  ],
+  "prompt_curto": "Adicione Tokens de cor (Color tokens) ao site: nomes semânticos para cores usadas na interface. Use quando precisar manter coerência visual. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

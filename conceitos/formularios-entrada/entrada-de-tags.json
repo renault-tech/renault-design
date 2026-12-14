@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "entrada-de-tags",
+  "nome_pt": "Entrada de tags",
+  "nome_en": "Tag input",
+  "tipo": "componente",
+  "categoria": "formularios-entrada",
+  "camada": "B",
+  "origem": "pdf-base",
+  "sinonimos": [
+    "adicionar etiquetas",
+    "tokens"
+  ],
+  "descricao": "Campo que transforma texto digitado em etiquetas.",
+  "quando_usar": [
+    "palavras-chave e e-mails"
+  ],
+  "prompt_curto": "Adicione Entrada de tags (Tag input) ao site: campo que transforma texto digitado em etiquetas. Use quando precisar palavras-chave e e-mails. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

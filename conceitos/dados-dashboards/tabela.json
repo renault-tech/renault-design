@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "tabela",
+  "nome_pt": "Tabela",
+  "nome_en": "Table",
+  "tipo": "componente",
+  "categoria": "dados-dashboards",
+  "camada": "B",
+  "origem": "pdf-base",
+  "sinonimos": [
+    "grade de dados",
+    "planilha"
+  ],
+  "descricao": "Linhas e colunas para comparar dados.",
+  "quando_usar": [
+    "dados com várias colunas comparáveis"
+  ],
+  "prompt_curto": "Adicione Tabela (Table) ao site: linhas e colunas para comparar dados. Use quando precisar dados com várias colunas comparáveis. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14",
+  "parecidos": [
+    {
+      "id": "tabela-de-dados",
+      "diferenca": "Tabela apresenta dados; a de dados soma ordenar, filtrar, paginar e selecionar."
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "menu-hamburguer",
+  "nome_pt": "Menu hambúrguer",
+  "nome_en": "Hamburger menu",
+  "tipo": "componente",
+  "categoria": "navegacao",
+  "camada": "B",
+  "origem": "pdf-base",
+  "sinonimos": [
+    "três linhas",
+    "menu mobile"
+  ],
+  "descricao": "Ícone de três linhas que abre a navegação em telas pequenas.",
+  "quando_usar": [
+    "navegação principal no celular"
+  ],
+  "prompt_curto": "Adicione Menu hambúrguer (Hamburger menu) ao site: ícone de três linhas que abre a navegação em telas pequenas. Use quando precisar navegação principal no celular. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14",
+  "parecidos": [
+    {
+      "id": "menu-kebab",
+      "diferenca": "O kebab abre ações de um item; o hambúrguer abre a navegação do site."
+    }
+  ]
+}

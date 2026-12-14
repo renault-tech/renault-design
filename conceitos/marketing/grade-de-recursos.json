@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "grade-de-recursos",
+  "nome_pt": "Grade de recursos",
+  "nome_en": "Feature grid",
+  "tipo": "bloco",
+  "categoria": "marketing",
+  "camada": "B",
+  "origem": "pdf-base",
+  "sinonimos": [
+    "benefícios",
+    "features"
+  ],
+  "descricao": "Grade de cards com recursos ou benefícios.",
+  "quando_usar": [
+    "listar o que o produto faz"
+  ],
+  "prompt_curto": "Adicione Grade de recursos (Feature grid) ao site: grade de cards com recursos ou benefícios. Use quando precisar listar o que o produto faz. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

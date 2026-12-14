@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "linha-do-tempo",
+  "nome_pt": "Linha do tempo",
+  "nome_en": "Timeline",
+  "tipo": "componente",
+  "categoria": "conteudo-midia",
+  "camada": "B",
+  "origem": "pdf-base",
+  "sinonimos": [
+    "histórico",
+    "cronologia"
+  ],
+  "descricao": "Eventos em ordem cronológica ao longo de uma linha.",
+  "quando_usar": [
+    "histórico e processos"
+  ],
+  "prompt_curto": "Adicione Linha do tempo (Timeline) ao site: eventos em ordem cronológica ao longo de uma linha. Use quando precisar histórico e processos. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

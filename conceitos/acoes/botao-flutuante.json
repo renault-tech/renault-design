@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "botao-flutuante",
+  "nome_pt": "Botão flutuante",
+  "nome_en": "Floating action button (FAB)",
+  "tipo": "componente",
+  "categoria": "acoes",
+  "camada": "B",
+  "origem": "pdf-base",
+  "sinonimos": [
+    "FAB",
+    "botão redondo fixo"
+  ],
+  "descricao": "Botão circular fixo sobre o conteúdo para a ação principal.",
+  "quando_usar": [
+    "ação principal da tela no celular"
+  ],
+  "prompt_curto": "Adicione Botão flutuante (Floating action button (FAB)) ao site: botão circular fixo sobre o conteúdo para a ação principal. Use quando precisar ação principal da tela no celular. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14",
+  "parecidos": [
+    {
+      "id": "widget-de-chat",
+      "diferenca": "FAB é a ação principal da tela; o widget de chat abre uma conversa de atendimento."
+    },
+    {
+      "id": "voltar-ao-topo",
+      "diferenca": "Voltar ao topo só rola a página; o FAB dispara a ação principal do contexto."
+    }
+  ]
+}

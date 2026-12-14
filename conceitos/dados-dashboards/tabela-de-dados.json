@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "tabela-de-dados",
+  "nome_pt": "Tabela de dados",
+  "nome_en": "Data table",
+  "tipo": "componente",
+  "categoria": "dados-dashboards",
+  "camada": "B",
+  "origem": "pdf-base",
+  "sinonimos": [
+    "datagrid",
+    "tabela com ordenação"
+  ],
+  "descricao": "Tabela com ordenar, filtrar, paginar e selecionar.",
+  "quando_usar": [
+    "grandes volumes de dados"
+  ],
+  "prompt_curto": "Adicione Tabela de dados (Data table) ao site: tabela com ordenar, filtrar, paginar e selecionar. Use quando precisar grandes volumes de dados. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14",
+  "especializacaoDe": "tabela",
+  "parecidos": [
+    {
+      "id": "tabela",
+      "diferenca": "Tabela apresenta dados; a de dados soma ordenar, filtrar, paginar e selecionar."
+    }
+  ]
+}

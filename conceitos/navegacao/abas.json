@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "abas",
+  "nome_pt": "Abas",
+  "nome_en": "Tabs",
+  "tipo": "componente",
+  "categoria": "navegacao",
+  "camada": "B",
+  "origem": "pdf-base",
+  "sinonimos": [
+    "tabs",
+    "guias"
+  ],
+  "descricao": "Rótulos que alternam entre painéis de conteúdo na mesma área.",
+  "quando_usar": [
+    "dividir conteúdo relacionado"
+  ],
+  "prompt_curto": "Adicione Abas (Tabs) ao site: rótulos que alternam entre painéis de conteúdo na mesma área. Use quando precisar dividir conteúdo relacionado. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14",
+  "parecidos": [
+    {
+      "id": "controle-segmentado",
+      "diferenca": "Abas trocam painéis de conteúdo; o controle segmentado troca o modo de uma visão."
+    }
+  ]
+}

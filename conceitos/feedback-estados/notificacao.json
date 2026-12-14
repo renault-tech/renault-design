@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "notificacao",
+  "nome_pt": "Notificação",
+  "nome_en": "Notification",
+  "tipo": "componente",
+  "categoria": "feedback-estados",
+  "camada": "B",
+  "origem": "pdf-base",
+  "sinonimos": [
+    "aviso do sistema",
+    "central de notificações"
+  ],
+  "descricao": "Aviso sobre evento, às vezes guardado em uma central.",
+  "quando_usar": [
+    "eventos fora do fluxo atual"
+  ],
+  "prompt_curto": "Adicione Notificação (Notification) ao site: aviso sobre evento, às vezes guardado em uma central. Use quando precisar eventos fora do fluxo atual. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

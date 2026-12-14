@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Atlas de Interface</title>
+<style>
+:root{--bg:#f6f5f2;--fg:#1c1b19;--mut:#6b675f;--card:#fff;--line:#e3e0d8;--ac:#c8102e;--r:12px}
+@media(prefers-color-scheme:dark){:root{--bg:#161512;--fg:#f1efe9;--mut:#a09b90;--card:#1f1e1a;--line:#34322c}}
+*{box-sizing:border-box}body{margin:0;font:15px/1.5 system-ui,sans-serif;background:var(--bg);color:var(--fg)}
+header{padding:28px 24px 8px;max-width:1200px;margin:auto}h1{margin:0 0 4px;font-size:26px}header p{margin:0 0 16px;color:var(--mut)}
+#q{width:100%;padding:14px 16px;font-size:17px;border:1px solid var(--line);border-radius:var(--r);background:var(--card);color:var(--fg)}
+:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
+.filtros{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}select{padding:8px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--fg)}
+main{max-width:1200px;margin:auto;padding:0 24px 48px}#n{color:var(--mut);margin:4px 0 12px}
+.grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}
+.card{text-align:left;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:14px;cursor:pointer;color:inherit;font:inherit}
+.card:hover{border-color:var(--ac)}.card b{display:block}.card small{color:var(--mut)}.card p{margin:8px 0 0;font-size:13px;color:var(--mut)}
+.tag{display:inline-block;font-size:11px;padding:2px 8px;border:1px solid var(--line);border-radius:99px;margin-top:8px;color:var(--mut)}
+dialog{max-width:640px;width:calc(100% - 32px);border:1px solid var(--line);border-radius:var(--r);background:var(--card);color:var(--fg);padding:24px}
+dialog::backdrop{background:#0008}h2{margin:0}h3{margin:18px 0 4px;font-size:13px;text-transform:uppercase;color:var(--mut)}
+pre{white-space:pre-wrap;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:12px;margin:0}
+button.b{padding:9px 14px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--fg);cursor:pointer;margin-top:8px}
+button.b.p{background:var(--ac);border-color:var(--ac);color:#fff}a.rel{color:var(--ac);cursor:pointer;text-decoration:underline}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body>
+<header><h1>Atlas de Interface</h1><p>Ache o componente pelo nome, em português ou inglês, ou descrevendo o que você quer.</p>
+<input id="q" type="search" placeholder="Ex.: seta para voltar ao início da página" aria-label="Buscar">
+<div class="filtros"><select id="fc" aria-label="Categoria"></select><select id="ft" aria-label="Tipo"></select></div></header>
+<main><div id="n" aria-live="polite"></div><div class="grade" id="g"></div></main>
+<dialog id="d"><div id="dc"></div><button class="b" onclick="d.close()">Fechar</button></dialog>
+<script>
+const ATLAS=/*CATALOGO*/null;
+const $=i=>document.getElementById(i),norm=s=>(s||'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
+const cats=Object.fromEntries(ATLAS.categorias.map(c=>[c.id,c.nome])),porId=Object.fromEntries(ATLAS.conceitos.map(c=>[c.id,c]));
+$('fc').innerHTML='<option value="">Todas as categorias</option>'+ATLAS.categorias.map(c=>`<option value="${c.id}">${c.nome}</option>`).join('');
+$('ft').innerHTML='<option value="">Todos os tipos</option>'+[...new Set(ATLAS.conceitos.map(c=>c.tipo))].sort().map(t=>`<option>${t}</option>`).join('');
+const idx=ATLAS.conceitos.map(c=>({c,t:norm([c.nome_pt,c.nome_en,...(c.sinonimos||[]),...(c.termos_de_busca||[]),c.descricao].join(' '))}));
+const esc=s=>String(s).replace(/[&<>"]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]));
+function render(){const q=norm($('q').value).split(/\s+/).filter(Boolean),fc=$('fc').value,ft=$('ft').value;
+ const r=idx.filter(({c,t})=>(!fc||c.categoria===fc)&&(!ft||c.tipo===ft)&&q.every(w=>t.includes(w))).map(x=>x.c);
+ $('n').textContent=r.length+' de '+ATLAS.conceitos.length+' conceitos';
+ $('g').innerHTML=r.map(c=>`<button class="card" data-id="${c.id}"><b>${esc(c.nome_pt)}</b><small>${esc(c.nome_en)}</small><p>${esc(c.descricao)}</p><span class="tag">${cats[c.categoria]}</span> <span class="tag">${c.tipo}</span></button>`).join('')}
+function abrir(id){const c=porId[id];const L=(t,a)=>a&&a.length?`<h3>${t}</h3><ul>${a.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:'';
+ $('dc').innerHTML=`<h2>${esc(c.nome_pt)}</h2><small>${esc(c.nome_en)} · ${cats[c.categoria]} · ${c.tipo}${c.camada==='A'?' · completo':''}</small><p>${esc(c.descricao)}</p>`+
+ L('Quando usar',c.quando_usar)+L('Quando evitar',c.quando_evitar)+L('Estados',c.estados)+L('Comportamento',c.comportamento)+
+ (c.parecidos?`<h3>Parecidos</h3><ul>${c.parecidos.map(p=>`<li><a class="rel" data-id="${p.id}">${esc(porId[p.id].nome_pt)}</a>: ${esc(p.diferenca)}</li>`).join('')}</ul>`:'')+
+ `<h3>Peça assim</h3><pre id="pr">${esc(c.prompt_completo||c.prompt_curto)}</pre><button class="b p" id="cp">Copiar frase</button> <button class="b" id="cj">Copiar JSON</button>`;
+ $('cp').onclick=()=>navigator.clipboard.writeText(c.prompt_completo||c.prompt_curto);$('cj').onclick=()=>navigator.clipboard.writeText(JSON.stringify({schema:'atlas.spec/1',conceito:c.id,variante:(c.variantes||[{}])[0].id||null,propriedades:Object.fromEntries((c.propriedades?.campos||[]).map(k=>[k.chave,k.padrao]))},null,2));
+ if(!d.open)d.showModal()}
+$('q').oninput=$('fc').onchange=$('ft').onchange=render;
+document.addEventListener('click',e=>{const t=e.target.closest('[data-id]');if(t)abrir(t.dataset.id)});
+render();
+</script></body></html>

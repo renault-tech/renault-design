@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "tabela-de-comparacao",
+  "nome_pt": "Tabela de comparação",
+  "nome_en": "Comparison table",
+  "tipo": "bloco",
+  "categoria": "marketing",
+  "camada": "B",
+  "origem": "pdf-base",
+  "sinonimos": [
+    "comparar planos",
+    "tabela de recursos"
+  ],
+  "descricao": "Tabela que compara planos ou produtos.",
+  "quando_usar": [
+    "ajudar a escolher"
+  ],
+  "prompt_curto": "Adicione Tabela de comparação (Comparison table) ao site: tabela que compara planos ou produtos. Use quando precisar ajudar a escolher. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

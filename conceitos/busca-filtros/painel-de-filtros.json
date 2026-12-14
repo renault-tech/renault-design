@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "painel-de-filtros",
+  "nome_pt": "Painel de filtros",
+  "nome_en": "Filter panel",
+  "tipo": "componente",
+  "categoria": "busca-filtros",
+  "camada": "B",
+  "origem": "pdf-base",
+  "sinonimos": [
+    "facetas",
+    "filtrar resultados"
+  ],
+  "descricao": "Conjunto de filtros para refinar uma lista.",
+  "quando_usar": [
+    "catálogos e resultados longos"
+  ],
+  "prompt_curto": "Adicione Painel de filtros (Filter panel) ao site: conjunto de filtros para refinar uma lista. Use quando precisar catálogos e resultados longos. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

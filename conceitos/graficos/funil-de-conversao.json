@@ -1,0 +1,21 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "funil-de-conversao",
+  "nome_pt": "Funil de conversão",
+  "nome_en": "Funnel chart",
+  "tipo": "componente",
+  "categoria": "graficos",
+  "camada": "B",
+  "origem": "banco-lacuna",
+  "sinonimos": [
+    "funil de vendas"
+  ],
+  "descricao": "Etapas com a queda de volume entre elas.",
+  "quando_usar": [
+    "conversão e vendas"
+  ],
+  "prompt_curto": "Adicione Funil de conversão (Funnel chart) ao site: etapas com a queda de volume entre elas. Use quando precisar conversão e vendas. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

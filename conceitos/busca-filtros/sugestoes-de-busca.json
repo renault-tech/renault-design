@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "sugestoes-de-busca",
+  "nome_pt": "Sugestões de busca",
+  "nome_en": "Search suggestions",
+  "tipo": "componente",
+  "categoria": "busca-filtros",
+  "camada": "B",
+  "origem": "banco-lacuna",
+  "sinonimos": [
+    "buscas populares",
+    "autocomplete de busca"
+  ],
+  "descricao": "Lista de termos sugeridos ao focar no campo de busca.",
+  "quando_usar": [
+    "guiar quem busca"
+  ],
+  "prompt_curto": "Adicione Sugestões de busca (Search suggestions) ao site: lista de termos sugeridos ao focar no campo de busca. Use quando precisar guiar quem busca. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

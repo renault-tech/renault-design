@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "contraste-de-cores",
+  "nome_pt": "Contraste de cores",
+  "nome_en": "Color contrast",
+  "tipo": "padrao",
+  "categoria": "acessibilidade",
+  "camada": "B",
+  "origem": "banco-lacuna",
+  "sinonimos": [
+    "razão de contraste",
+    "WCAG"
+  ],
+  "descricao": "Relação mínima de contraste entre texto e fundo.",
+  "quando_usar": [
+    "todo texto"
+  ],
+  "prompt_curto": "Adicione Contraste de cores (Color contrast) ao site: relação mínima de contraste entre texto e fundo. Use quando precisar todo texto. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

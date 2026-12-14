@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "area-de-texto",
+  "nome_pt": "Área de texto",
+  "nome_en": "Textarea",
+  "tipo": "componente",
+  "categoria": "formularios-entrada",
+  "camada": "B",
+  "origem": "pdf-base",
+  "sinonimos": [
+    "texto longo",
+    "caixa grande"
+  ],
+  "descricao": "Campo de várias linhas para texto longo.",
+  "quando_usar": [
+    "mensagens e comentários"
+  ],
+  "prompt_curto": "Adicione Área de texto (Textarea) ao site: campo de várias linhas para texto longo. Use quando precisar mensagens e comentários. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14",
+  "parecidos": [
+    {
+      "id": "campo-de-texto",
+      "diferenca": "Campo de texto é de uma linha; a área de texto aceita texto longo."
+    }
+  ]
+}

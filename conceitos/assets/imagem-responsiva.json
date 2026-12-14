@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "imagem-responsiva",
+  "nome_pt": "Imagem responsiva",
+  "nome_en": "Responsive image",
+  "tipo": "asset",
+  "categoria": "assets",
+  "camada": "B",
+  "origem": "banco-lacuna",
+  "sinonimos": [
+    "srcset",
+    "imagem adaptável"
+  ],
+  "descricao": "Imagem que carrega no tamanho certo para a tela.",
+  "quando_usar": [
+    "desempenho em qualquer tela"
+  ],
+  "prompt_curto": "Adicione Imagem responsiva (Responsive image) ao site: imagem que carrega no tamanho certo para a tela. Use quando precisar desempenho em qualquer tela. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

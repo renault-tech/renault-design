@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "tabela-de-permissoes",
+  "nome_pt": "Matriz de permissões",
+  "nome_en": "Permissions matrix",
+  "tipo": "componente",
+  "categoria": "admin-saas",
+  "camada": "B",
+  "origem": "banco-lacuna",
+  "sinonimos": [
+    "papéis e acessos",
+    "RBAC"
+  ],
+  "descricao": "Tabela que cruza papéis e permissões.",
+  "quando_usar": [
+    "administração de equipes"
+  ],
+  "prompt_curto": "Adicione Matriz de permissões (Permissions matrix) ao site: tabela que cruza papéis e permissões. Use quando precisar administração de equipes. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

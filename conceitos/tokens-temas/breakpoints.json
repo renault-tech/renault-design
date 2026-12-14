@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "breakpoints",
+  "nome_pt": "Pontos de quebra",
+  "nome_en": "Breakpoints",
+  "tipo": "token",
+  "categoria": "tokens-temas",
+  "camada": "B",
+  "origem": "banco-lacuna",
+  "sinonimos": [
+    "responsivo",
+    "larguras de tela"
+  ],
+  "descricao": "Larguras em que o layout muda.",
+  "quando_usar": [
+    "layouts responsivos"
+  ],
+  "prompt_curto": "Adicione Pontos de quebra (Breakpoints) ao site: larguras em que o layout muda. Use quando precisar layouts responsivos. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

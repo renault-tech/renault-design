@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "rodape-completo",
+  "nome_pt": "Rodapé completo",
+  "nome_en": "Mega footer",
+  "tipo": "bloco",
+  "categoria": "navegacao",
+  "camada": "B",
+  "origem": "pdf-base",
+  "sinonimos": [
+    "footer",
+    "rodapé com colunas"
+  ],
+  "descricao": "Rodapé com colunas de links, contato e redes.",
+  "quando_usar": [
+    "fechar o site com navegação"
+  ],
+  "prompt_curto": "Adicione Rodapé completo (Mega footer) ao site: rodapé com colunas de links, contato e redes. Use quando precisar fechar o site com navegação. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

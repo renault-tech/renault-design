@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "campo-de-formulario",
+  "nome_pt": "Campo de formulário completo",
+  "nome_en": "Form field",
+  "tipo": "componente",
+  "categoria": "formularios-entrada",
+  "camada": "B",
+  "origem": "pdf-base",
+  "sinonimos": [
+    "rótulo e erro",
+    "form group"
+  ],
+  "descricao": "Campo com rótulo, ajuda e mensagem de erro.",
+  "quando_usar": [
+    "qualquer formulário"
+  ],
+  "prompt_curto": "Adicione Campo de formulário completo (Form field) ao site: campo com rótulo, ajuda e mensagem de erro. Use quando precisar qualquer formulário. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

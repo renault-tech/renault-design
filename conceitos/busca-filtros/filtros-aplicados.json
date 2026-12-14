@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "filtros-aplicados",
+  "nome_pt": "Filtros aplicados",
+  "nome_en": "Applied filters",
+  "tipo": "componente",
+  "categoria": "busca-filtros",
+  "camada": "B",
+  "origem": "banco-lacuna",
+  "sinonimos": [
+    "chips de filtro",
+    "limpar filtros"
+  ],
+  "descricao": "Linha de chips mostrando os filtros ativos.",
+  "quando_usar": [
+    "listas filtradas"
+  ],
+  "prompt_curto": "Adicione Filtros aplicados (Applied filters) ao site: linha de chips mostrando os filtros ativos. Use quando precisar listas filtradas. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

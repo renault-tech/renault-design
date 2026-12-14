@@ -1,0 +1,21 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "captura-de-leads",
+  "nome_pt": "Captura de leads",
+  "nome_en": "Lead capture form",
+  "tipo": "bloco",
+  "categoria": "marketing",
+  "camada": "B",
+  "origem": "pdf-base",
+  "sinonimos": [
+    "formulário de contato comercial"
+  ],
+  "descricao": "Formulário curto para gerar contatos.",
+  "quando_usar": [
+    "coletar interessados"
+  ],
+  "prompt_curto": "Adicione Captura de leads (Lead capture form) ao site: formulário curto para gerar contatos. Use quando precisar coletar interessados. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

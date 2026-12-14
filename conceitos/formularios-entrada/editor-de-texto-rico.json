@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "editor-de-texto-rico",
+  "nome_pt": "Editor de texto rico",
+  "nome_en": "Rich text editor",
+  "tipo": "componente",
+  "categoria": "formularios-entrada",
+  "camada": "B",
+  "origem": "pdf-base",
+  "sinonimos": [
+    "WYSIWYG",
+    "editor de texto"
+  ],
+  "descricao": "Editor com negrito, listas e links.",
+  "quando_usar": [
+    "conteúdo formatado"
+  ],
+  "prompt_curto": "Adicione Editor de texto rico (Rich text editor) ao site: editor com negrito, listas e links. Use quando precisar conteúdo formatado. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

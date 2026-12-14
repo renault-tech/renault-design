@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "passkey",
+  "nome_pt": "Passkey",
+  "nome_en": "Passkey",
+  "tipo": "fluxo",
+  "categoria": "autenticacao-conta",
+  "camada": "B",
+  "origem": "banco-lacuna",
+  "sinonimos": [
+    "chave de acesso",
+    "biometria"
+  ],
+  "descricao": "Entrada sem senha com biometria ou chave do dispositivo.",
+  "quando_usar": [
+    "login moderno e seguro"
+  ],
+  "prompt_curto": "Adicione Passkey (Passkey) ao site: entrada sem senha com biometria ou chave do dispositivo. Use quando precisar login moderno e seguro. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14",
+  "parecidos": [
+    {
+      "id": "mfa",
+      "diferenca": "Passkey substitui a senha; MFA adiciona um segundo fator à senha."
+    }
+  ]
+}

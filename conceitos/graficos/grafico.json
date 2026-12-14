@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "grafico",
+  "nome_pt": "Gráfico",
+  "nome_en": "Chart",
+  "tipo": "componente",
+  "categoria": "graficos",
+  "camada": "B",
+  "origem": "pdf-base",
+  "sinonimos": [
+    "chart",
+    "gráfico de barras"
+  ],
+  "descricao": "Representação visual de dados em barras, linhas ou pizza.",
+  "quando_usar": [
+    "comparar e mostrar tendências"
+  ],
+  "prompt_curto": "Adicione Gráfico (Chart) ao site: representação visual de dados em barras, linhas ou pizza. Use quando precisar comparar e mostrar tendências. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

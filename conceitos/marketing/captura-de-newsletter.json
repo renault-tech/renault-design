@@ -1,0 +1,21 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "captura-de-newsletter",
+  "nome_pt": "Captura de newsletter",
+  "nome_en": "Newsletter signup",
+  "tipo": "bloco",
+  "categoria": "marketing",
+  "camada": "B",
+  "origem": "pdf-base",
+  "sinonimos": [
+    "inscrição por e-mail"
+  ],
+  "descricao": "Campo de e-mail para assinar novidades.",
+  "quando_usar": [
+    "formar lista de contatos"
+  ],
+  "prompt_curto": "Adicione Captura de newsletter (Newsletter signup) ao site: campo de e-mail para assinar novidades. Use quando precisar formar lista de contatos. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

@@ -1,0 +1,21 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "movimento-reduzido",
+  "nome_pt": "Movimento reduzido",
+  "nome_en": "Reduced motion",
+  "tipo": "padrao",
+  "categoria": "acessibilidade",
+  "camada": "B",
+  "origem": "banco-lacuna",
+  "sinonimos": [
+    "prefers-reduced-motion"
+  ],
+  "descricao": "Alternativa sem animação para quem prefere menos movimento.",
+  "quando_usar": [
+    "toda animação não essencial"
+  ],
+  "prompt_curto": "Adicione Movimento reduzido (Reduced motion) ao site: alternativa sem animação para quem prefere menos movimento. Use quando precisar toda animação não essencial. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

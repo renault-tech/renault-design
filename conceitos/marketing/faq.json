@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "faq",
+  "nome_pt": "Perguntas frequentes",
+  "nome_en": "FAQ section",
+  "tipo": "bloco",
+  "categoria": "marketing",
+  "camada": "B",
+  "origem": "pdf-base",
+  "sinonimos": [
+    "dúvidas",
+    "FAQ"
+  ],
+  "descricao": "Lista de perguntas e respostas em sanfona.",
+  "quando_usar": [
+    "reduzir dúvidas"
+  ],
+  "prompt_curto": "Adicione Perguntas frequentes (FAQ section) ao site: lista de perguntas e respostas em sanfona. Use quando precisar reduzir dúvidas. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

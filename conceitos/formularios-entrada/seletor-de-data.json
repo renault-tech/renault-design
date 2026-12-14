@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "seletor-de-data",
+  "nome_pt": "Seletor de data",
+  "nome_en": "Date picker",
+  "tipo": "componente",
+  "categoria": "formularios-entrada",
+  "camada": "B",
+  "origem": "pdf-base",
+  "sinonimos": [
+    "datepicker",
+    "escolher data"
+  ],
+  "descricao": "Campo que abre um calendário para escolher uma data.",
+  "quando_usar": [
+    "agendamentos e prazos"
+  ],
+  "prompt_curto": "Adicione Seletor de data (Date picker) ao site: campo que abre um calendário para escolher uma data. Use quando precisar agendamentos e prazos. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14",
+  "parecidos": [
+    {
+      "id": "calendario",
+      "diferenca": "Calendário mostra a agenda; o seletor de data só escolhe um valor para um campo."
+    }
+  ]
+}

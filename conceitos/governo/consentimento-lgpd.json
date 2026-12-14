@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "consentimento-lgpd",
+  "nome_pt": "Central de privacidade",
+  "nome_en": "Privacy preferences",
+  "tipo": "componente",
+  "categoria": "governo",
+  "camada": "B",
+  "origem": "banco-lacuna",
+  "sinonimos": [
+    "preferências de cookies",
+    "LGPD"
+  ],
+  "descricao": "Tela para gerenciar consentimentos de dados.",
+  "quando_usar": [
+    "conformidade com a LGPD"
+  ],
+  "prompt_curto": "Adicione Central de privacidade (Privacy preferences) ao site: tela para gerenciar consentimentos de dados. Use quando precisar conformidade com a LGPD. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

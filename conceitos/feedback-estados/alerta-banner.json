@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "alerta-banner",
+  "nome_pt": "Alerta / Banner",
+  "nome_en": "Alert / Banner",
+  "tipo": "componente",
+  "categoria": "feedback-estados",
+  "camada": "B",
+  "origem": "pdf-base",
+  "sinonimos": [
+    "aviso fixo",
+    "mensagem de status"
+  ],
+  "descricao": "Bloco de mensagem fixo no conteúdo, com nível de severidade.",
+  "quando_usar": [
+    "avisos que ficam visíveis até serem resolvidos"
+  ],
+  "prompt_curto": "Adicione Alerta / Banner (Alert / Banner) ao site: bloco de mensagem fixo no conteúdo, com nível de severidade. Use quando precisar avisos que ficam visíveis até serem resolvidos. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14",
+  "parecidos": [
+    {
+      "id": "barra-de-anuncio",
+      "diferenca": "O alerta aparece dentro do conteúdo; a barra de anúncio fica no topo do site."
+    },
+    {
+      "id": "banner-de-cookies",
+      "diferenca": "O alerta informa; o banner de cookies pede consentimento e guarda a escolha."
+    }
+  ]
+}

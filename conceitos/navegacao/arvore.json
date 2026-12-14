@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "arvore",
+  "nome_pt": "Árvore",
+  "nome_en": "Tree view",
+  "tipo": "componente",
+  "categoria": "navegacao",
+  "camada": "B",
+  "origem": "pdf-base",
+  "sinonimos": [
+    "hierarquia",
+    "pastas"
+  ],
+  "descricao": "Itens aninhados que expandem e recolhem.",
+  "quando_usar": [
+    "pastas e categorias"
+  ],
+  "prompt_curto": "Adicione Árvore (Tree view) ao site: itens aninhados que expandem e recolhem. Use quando precisar pastas e categorias. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

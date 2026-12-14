@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "como-funciona",
+  "nome_pt": "Como funciona",
+  "nome_en": "How it works",
+  "tipo": "bloco",
+  "categoria": "marketing",
+  "camada": "B",
+  "origem": "pdf-base",
+  "sinonimos": [
+    "passo a passo",
+    "etapas do processo"
+  ],
+  "descricao": "Sequência curta de passos do processo.",
+  "quando_usar": [
+    "explicar o uso em poucos passos"
+  ],
+  "prompt_curto": "Adicione Como funciona (How it works) ao site: sequência curta de passos do processo. Use quando precisar explicar o uso em poucos passos. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

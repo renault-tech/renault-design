@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "biblioteca-de-icones",
+  "nome_pt": "Biblioteca de ícones",
+  "nome_en": "Icon set",
+  "tipo": "asset",
+  "categoria": "assets",
+  "camada": "B",
+  "origem": "banco-lacuna",
+  "sinonimos": [
+    "Lucide",
+    "Heroicons"
+  ],
+  "descricao": "Conjunto coerente de ícones.",
+  "quando_usar": [
+    "manter consistência"
+  ],
+  "prompt_curto": "Adicione Biblioteca de ícones (Icon set) ao site: conjunto coerente de ícones. Use quando precisar manter consistência. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "campo-de-texto",
+  "nome_pt": "Campo de texto",
+  "nome_en": "Text field",
+  "tipo": "componente",
+  "categoria": "formularios-entrada",
+  "camada": "B",
+  "origem": "pdf-base",
+  "sinonimos": [
+    "input",
+    "caixa de texto"
+  ],
+  "descricao": "Campo de uma linha para digitar texto.",
+  "quando_usar": [
+    "nomes, e-mails e dados curtos"
+  ],
+  "prompt_curto": "Adicione Campo de texto (Text field) ao site: campo de uma linha para digitar texto. Use quando precisar nomes, e-mails e dados curtos. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14",
+  "parecidos": [
+    {
+      "id": "area-de-texto",
+      "diferenca": "Campo de texto é de uma linha; a área de texto aceita texto longo."
+    }
+  ]
+}

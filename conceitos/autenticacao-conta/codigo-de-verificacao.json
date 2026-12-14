@@ -1,0 +1,23 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "codigo-de-verificacao",
+  "nome_pt": "Código de verificação",
+  "nome_en": "OTP input",
+  "tipo": "componente",
+  "categoria": "autenticacao-conta",
+  "camada": "B",
+  "origem": "pdf-base",
+  "sinonimos": [
+    "OTP",
+    "código SMS",
+    "PIN"
+  ],
+  "descricao": "Caixas separadas para digitar um código curto.",
+  "quando_usar": [
+    "verificar e-mail ou telefone"
+  ],
+  "prompt_curto": "Adicione Código de verificação (OTP input) ao site: caixas separadas para digitar um código curto. Use quando precisar verificar e-mail ou telefone. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

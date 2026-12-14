@@ -1,0 +1,21 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "seletor-de-hora",
+  "nome_pt": "Seletor de hora",
+  "nome_en": "Time picker",
+  "tipo": "componente",
+  "categoria": "formularios-entrada",
+  "camada": "B",
+  "origem": "pdf-base",
+  "sinonimos": [
+    "escolher horário"
+  ],
+  "descricao": "Controle para escolher horas e minutos.",
+  "quando_usar": [
+    "agendamentos"
+  ],
+  "prompt_curto": "Adicione Seletor de hora (Time picker) ao site: controle para escolher horas e minutos. Use quando precisar agendamentos. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

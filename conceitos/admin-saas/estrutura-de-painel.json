@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "estrutura-de-painel",
+  "nome_pt": "Estrutura de painel",
+  "nome_en": "Dashboard layout",
+  "tipo": "layout",
+  "categoria": "admin-saas",
+  "camada": "B",
+  "origem": "pdf-base",
+  "sinonimos": [
+    "app shell",
+    "layout de dashboard"
+  ],
+  "descricao": "Estrutura com menu lateral, topo e área de conteúdo.",
+  "quando_usar": [
+    "apps e áreas internas"
+  ],
+  "prompt_curto": "Adicione Estrutura de painel (Dashboard layout) ao site: estrutura com menu lateral, topo e área de conteúdo. Use quando precisar apps e áreas internas. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

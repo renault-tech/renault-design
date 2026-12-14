@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "menu-de-contexto",
+  "nome_pt": "Menu de contexto",
+  "nome_en": "Context menu",
+  "tipo": "componente",
+  "categoria": "sobreposicoes",
+  "camada": "B",
+  "origem": "pdf-base",
+  "sinonimos": [
+    "botão direito",
+    "right click"
+  ],
+  "descricao": "Menu que abre com o botão direito.",
+  "quando_usar": [
+    "ações sobre um item"
+  ],
+  "prompt_curto": "Adicione Menu de contexto (Context menu) ao site: menu que abre com o botão direito. Use quando precisar ações sobre um item. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

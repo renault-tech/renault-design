@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "escala-tipografica",
+  "nome_pt": "Escala tipográfica",
+  "nome_en": "Type scale",
+  "tipo": "token",
+  "categoria": "tokens-temas",
+  "camada": "B",
+  "origem": "banco-lacuna",
+  "sinonimos": [
+    "tamanhos de fonte",
+    "hierarquia"
+  ],
+  "descricao": "Conjunto de tamanhos e pesos de texto.",
+  "quando_usar": [
+    "hierarquia de texto"
+  ],
+  "prompt_curto": "Adicione Escala tipográfica (Type scale) ao site: conjunto de tamanhos e pesos de texto. Use quando precisar hierarquia de texto. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

@@ -1,0 +1,21 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "parcelamento",
+  "nome_pt": "Seletor de parcelas",
+  "nome_en": "Installment selector",
+  "tipo": "componente",
+  "categoria": "comercio",
+  "camada": "B",
+  "origem": "banco-lacuna",
+  "sinonimos": [
+    "parcelar no cartão"
+  ],
+  "descricao": "Lista de opções de parcelas com valor e juros.",
+  "quando_usar": [
+    "pagamento no cartão"
+  ],
+  "prompt_curto": "Adicione Seletor de parcelas (Installment selector) ao site: lista de opções de parcelas com valor e juros. Use quando precisar pagamento no cartão. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

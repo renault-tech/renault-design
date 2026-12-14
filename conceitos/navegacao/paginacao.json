@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "paginacao",
+  "nome_pt": "Paginação",
+  "nome_en": "Pagination",
+  "tipo": "componente",
+  "categoria": "navegacao",
+  "camada": "B",
+  "origem": "pdf-base",
+  "sinonimos": [
+    "páginas numeradas",
+    "próxima página"
+  ],
+  "descricao": "Controles para navegar entre páginas de resultados.",
+  "quando_usar": [
+    "listas longas com páginas"
+  ],
+  "prompt_curto": "Adicione Paginação (Pagination) ao site: controles para navegar entre páginas de resultados. Use quando precisar listas longas com páginas. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

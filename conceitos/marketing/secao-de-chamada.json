@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "secao-de-chamada",
+  "nome_pt": "Seção de chamada",
+  "nome_en": "CTA section",
+  "tipo": "bloco",
+  "categoria": "marketing",
+  "camada": "B",
+  "origem": "pdf-base",
+  "sinonimos": [
+    "call to action",
+    "convite final"
+  ],
+  "descricao": "Faixa com título e botão para converter.",
+  "quando_usar": [
+    "fechar a página com uma ação"
+  ],
+  "prompt_curto": "Adicione Seção de chamada (CTA section) ao site: faixa com título e botão para converter. Use quando precisar fechar a página com uma ação. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

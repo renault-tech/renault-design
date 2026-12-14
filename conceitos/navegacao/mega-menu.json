@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "mega-menu",
+  "nome_pt": "Mega menu",
+  "nome_en": "Mega menu",
+  "tipo": "componente",
+  "categoria": "navegacao",
+  "camada": "B",
+  "origem": "pdf-base",
+  "sinonimos": [
+    "menu grande",
+    "menu em colunas"
+  ],
+  "descricao": "Menu amplo com muitos links agrupados.",
+  "quando_usar": [
+    "sites com muitas seções"
+  ],
+  "prompt_curto": "Adicione Mega menu (Mega menu) ao site: menu amplo com muitos links agrupados. Use quando precisar sites com muitas seções. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

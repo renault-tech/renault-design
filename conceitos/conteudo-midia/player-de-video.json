@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "player-de-video",
+  "nome_pt": "Player de vídeo",
+  "nome_en": "Video player",
+  "tipo": "componente",
+  "categoria": "conteudo-midia",
+  "camada": "B",
+  "origem": "pdf-base",
+  "sinonimos": [
+    "reprodutor",
+    "controles de vídeo"
+  ],
+  "descricao": "Vídeo com controles de reproduzir, volume e tela cheia.",
+  "quando_usar": [
+    "conteúdo em vídeo"
+  ],
+  "prompt_curto": "Adicione Player de vídeo (Video player) ao site: vídeo com controles de reproduzir, volume e tela cheia. Use quando precisar conteúdo em vídeo. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

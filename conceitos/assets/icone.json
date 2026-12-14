@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "icone",
+  "nome_pt": "Ícone",
+  "nome_en": "Icon",
+  "tipo": "asset",
+  "categoria": "assets",
+  "camada": "B",
+  "origem": "pdf-base",
+  "sinonimos": [
+    "símbolo",
+    "pictograma"
+  ],
+  "descricao": "Desenho simples que representa uma ideia ou ação.",
+  "quando_usar": [
+    "reforçar rótulos"
+  ],
+  "prompt_curto": "Adicione Ícone (Icon) ao site: desenho simples que representa uma ideia ou ação. Use quando precisar reforçar rótulos. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

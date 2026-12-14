@@ -1,0 +1,27 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "trilho-de-navegacao",
+  "nome_pt": "Trilho de navegação",
+  "nome_en": "Navigation rail",
+  "tipo": "componente",
+  "categoria": "navegacao",
+  "camada": "B",
+  "origem": "pdf-base",
+  "sinonimos": [
+    "barra lateral estreita"
+  ],
+  "descricao": "Coluna estreita só com ícones de navegação.",
+  "quando_usar": [
+    "tablets e apps compactos"
+  ],
+  "prompt_curto": "Adicione Trilho de navegação (Navigation rail) ao site: coluna estreita só com ícones de navegação. Use quando precisar tablets e apps compactos. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14",
+  "parecidos": [
+    {
+      "id": "sidebar",
+      "diferenca": "Sidebar tem ícones e texto; o trilho é estreito e só mostra ícones."
+    }
+  ]
+}

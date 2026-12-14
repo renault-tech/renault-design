@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "tooltip",
+  "nome_pt": "Tooltip",
+  "nome_en": "Tooltip",
+  "tipo": "componente",
+  "categoria": "sobreposicoes",
+  "camada": "B",
+  "origem": "pdf-base",
+  "sinonimos": [
+    "dica flutuante",
+    "balão de ajuda"
+  ],
+  "descricao": "Rótulo pequeno que surge ao passar o mouse ou focar.",
+  "quando_usar": [
+    "explicar ícones e termos curtos"
+  ],
+  "prompt_curto": "Adicione Tooltip (Tooltip) ao site: rótulo pequeno que surge ao passar o mouse ou focar. Use quando precisar explicar ícones e termos curtos. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14",
+  "parecidos": [
+    {
+      "id": "popover",
+      "diferenca": "Tooltip só mostra texto curto; popover aceita conteúdo e interação."
+    }
+  ]
+}

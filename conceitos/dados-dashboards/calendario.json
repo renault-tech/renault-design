@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "calendario",
+  "nome_pt": "Calendário",
+  "nome_en": "Calendar",
+  "tipo": "componente",
+  "categoria": "dados-dashboards",
+  "camada": "B",
+  "origem": "pdf-base",
+  "sinonimos": [
+    "agenda mensal",
+    "month view"
+  ],
+  "descricao": "Grade de dias do mês, com eventos ou seleção.",
+  "quando_usar": [
+    "visualizar agenda"
+  ],
+  "prompt_curto": "Adicione Calendário (Calendar) ao site: grade de dias do mês, com eventos ou seleção. Use quando precisar visualizar agenda. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14",
+  "parecidos": [
+    {
+      "id": "seletor-de-data",
+      "diferenca": "Calendário mostra a agenda; o seletor de data só escolhe um valor para um campo."
+    }
+  ]
+}

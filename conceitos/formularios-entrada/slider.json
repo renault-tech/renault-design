@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "slider",
+  "nome_pt": "Controle deslizante",
+  "nome_en": "Slider",
+  "tipo": "componente",
+  "categoria": "formularios-entrada",
+  "camada": "B",
+  "origem": "pdf-base",
+  "sinonimos": [
+    "range",
+    "barra deslizante"
+  ],
+  "descricao": "Trilho com botão arrastável para escolher um valor numérico.",
+  "quando_usar": [
+    "volume, preço e faixas contínuas"
+  ],
+  "prompt_curto": "Adicione Controle deslizante (Slider) ao site: trilho com botão arrastável para escolher um valor numérico. Use quando precisar volume, preço e faixas contínuas. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

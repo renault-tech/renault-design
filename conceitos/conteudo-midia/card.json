@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "card",
+  "nome_pt": "Card",
+  "nome_en": "Card",
+  "tipo": "componente",
+  "categoria": "conteudo-midia",
+  "camada": "B",
+  "origem": "pdf-base",
+  "sinonimos": [
+    "cartão",
+    "bloco de conteúdo"
+  ],
+  "descricao": "Caixa que agrupa imagem, título e ações de um item.",
+  "quando_usar": [
+    "resumos clicáveis de itens"
+  ],
+  "prompt_curto": "Adicione Card (Card) ao site: caixa que agrupa imagem, título e ações de um item. Use quando precisar resumos clicáveis de itens. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14",
+  "parecidos": [
+    {
+      "id": "cartao-de-produto",
+      "diferenca": "Card é genérico; o cartão de produto tem foto, preço e botão de compra."
+    }
+  ]
+}

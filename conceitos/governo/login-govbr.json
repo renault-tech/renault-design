@@ -1,0 +1,21 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "login-govbr",
+  "nome_pt": "Entrar com gov.br",
+  "nome_en": "gov.br sign-in",
+  "tipo": "componente",
+  "categoria": "governo",
+  "camada": "B",
+  "origem": "banco-lacuna",
+  "sinonimos": [
+    "conta gov.br"
+  ],
+  "descricao": "Botão e fluxo de entrada com conta gov.br.",
+  "quando_usar": [
+    "serviços públicos"
+  ],
+  "prompt_curto": "Adicione Entrar com gov.br (gov.br sign-in) ao site: botão e fluxo de entrada com conta gov.br. Use quando precisar serviços públicos. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

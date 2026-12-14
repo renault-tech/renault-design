@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "estado-de-sucesso",
+  "nome_pt": "Estado de sucesso",
+  "nome_en": "Success state",
+  "tipo": "estado",
+  "categoria": "feedback-estados",
+  "camada": "B",
+  "origem": "banco-lacuna",
+  "sinonimos": [
+    "confirmação",
+    "concluído"
+  ],
+  "descricao": "Confirmação clara de que a ação deu certo.",
+  "quando_usar": [
+    "após enviar ou comprar"
+  ],
+  "prompt_curto": "Adicione Estado de sucesso (Success state) ao site: confirmação clara de que a ação deu certo. Use quando precisar após enviar ou comprar. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

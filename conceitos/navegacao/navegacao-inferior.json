@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "navegacao-inferior",
+  "nome_pt": "Navegação inferior",
+  "nome_en": "Bottom navigation",
+  "tipo": "componente",
+  "categoria": "navegacao",
+  "camada": "B",
+  "origem": "pdf-base",
+  "sinonimos": [
+    "tab bar",
+    "barra inferior"
+  ],
+  "descricao": "Barra fixa na base com 3 a 5 destinos principais.",
+  "quando_usar": [
+    "apps móveis com destinos de mesmo nível"
+  ],
+  "prompt_curto": "Adicione Navegação inferior (Bottom navigation) ao site: barra fixa na base com 3 a 5 destinos principais. Use quando precisar apps móveis com destinos de mesmo nível. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

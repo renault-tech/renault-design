@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "secao-sobre",
+  "nome_pt": "Seção sobre / história",
+  "nome_en": "About section",
+  "tipo": "bloco",
+  "categoria": "marketing",
+  "camada": "B",
+  "origem": "pdf-base",
+  "sinonimos": [
+    "quem somos",
+    "nossa história"
+  ],
+  "descricao": "Texto e imagens sobre a empresa.",
+  "quando_usar": [
+    "contar a origem e valores"
+  ],
+  "prompt_curto": "Adicione Seção sobre / história (About section) ao site: texto e imagens sobre a empresa. Use quando precisar contar a origem e valores. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

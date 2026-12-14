@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "interruptor",
+  "nome_pt": "Interruptor",
+  "nome_en": "Switch / Toggle",
+  "tipo": "componente",
+  "categoria": "formularios-entrada",
+  "camada": "B",
+  "origem": "pdf-base",
+  "sinonimos": [
+    "toggle",
+    "liga e desliga"
+  ],
+  "descricao": "Chave que liga ou desliga uma configuração na hora.",
+  "quando_usar": [
+    "configurações com efeito imediato"
+  ],
+  "prompt_curto": "Adicione Interruptor (Switch / Toggle) ao site: chave que liga ou desliga uma configuração na hora. Use quando precisar configurações com efeito imediato. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14",
+  "parecidos": [
+    {
+      "id": "checkbox",
+      "diferenca": "Checkbox é marcado e enviado depois; o interruptor aplica a mudança na hora."
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "resumo-do-pedido",
+  "nome_pt": "Resumo do pedido",
+  "nome_en": "Order summary",
+  "tipo": "componente",
+  "categoria": "comercio",
+  "camada": "B",
+  "origem": "pdf-base",
+  "sinonimos": [
+    "total da compra"
+  ],
+  "descricao": "Bloco com itens, frete e total.",
+  "quando_usar": [
+    "conferir antes de pagar"
+  ],
+  "prompt_curto": "Adicione Resumo do pedido (Order summary) ao site: bloco com itens, frete e total. Use quando precisar conferir antes de pagar. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

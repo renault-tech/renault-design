@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "secao-de-galeria",
+  "nome_pt": "Seção de galeria",
+  "nome_en": "Gallery section",
+  "tipo": "bloco",
+  "categoria": "conteudo-midia",
+  "camada": "B",
+  "origem": "pdf-base",
+  "sinonimos": [
+    "fotos",
+    "mosaico"
+  ],
+  "descricao": "Grade de imagens, com ampliação opcional.",
+  "quando_usar": [
+    "mostrar fotos"
+  ],
+  "prompt_curto": "Adicione Seção de galeria (Gallery section) ao site: grade de imagens, com ampliação opcional. Use quando precisar mostrar fotos. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

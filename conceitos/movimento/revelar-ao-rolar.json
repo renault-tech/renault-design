@@ -1,0 +1,21 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "revelar-ao-rolar",
+  "nome_pt": "Revelar ao rolar",
+  "nome_en": "Scroll reveal",
+  "tipo": "movimento",
+  "categoria": "movimento",
+  "camada": "B",
+  "origem": "banco-lacuna",
+  "sinonimos": [
+    "reveal on scroll"
+  ],
+  "descricao": "Conteúdo que aparece conforme a rolagem.",
+  "quando_usar": [
+    "páginas de marketing"
+  ],
+  "prompt_curto": "Adicione Revelar ao rolar (Scroll reveal) ao site: conteúdo que aparece conforme a rolagem. Use quando precisar páginas de marketing. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

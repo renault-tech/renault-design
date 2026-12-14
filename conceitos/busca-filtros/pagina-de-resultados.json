@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "pagina-de-resultados",
+  "nome_pt": "Página de resultados",
+  "nome_en": "Search results page",
+  "tipo": "pagina",
+  "categoria": "busca-filtros",
+  "camada": "B",
+  "origem": "pdf-base",
+  "sinonimos": [
+    "lista de busca",
+    "listagem"
+  ],
+  "descricao": "Página com resultados, filtros e ordenação.",
+  "quando_usar": [
+    "exibir buscas e categorias"
+  ],
+  "prompt_curto": "Adicione Página de resultados (Search results page) ao site: página com resultados, filtros e ordenação. Use quando precisar exibir buscas e categorias. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

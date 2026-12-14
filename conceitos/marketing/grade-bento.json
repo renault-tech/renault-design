@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "grade-bento",
+  "nome_pt": "Grade Bento",
+  "nome_en": "Bento grid",
+  "tipo": "bloco",
+  "categoria": "marketing",
+  "camada": "B",
+  "origem": "pdf-base",
+  "sinonimos": [
+    "bento",
+    "blocos assimétricos"
+  ],
+  "descricao": "Blocos de tamanhos variados em grade, estilo bento.",
+  "quando_usar": [
+    "destaques visuais variados"
+  ],
+  "prompt_curto": "Adicione Grade Bento (Bento grid) ao site: blocos de tamanhos variados em grade, estilo bento. Use quando precisar destaques visuais variados. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

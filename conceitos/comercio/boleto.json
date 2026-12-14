@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "boleto",
+  "nome_pt": "Pagamento por boleto",
+  "nome_en": "Boleto payment",
+  "tipo": "fluxo",
+  "categoria": "comercio",
+  "camada": "B",
+  "origem": "banco-lacuna",
+  "sinonimos": [
+    "boleto bancário",
+    "linha digitável"
+  ],
+  "descricao": "Exibição do boleto com linha digitável e vencimento.",
+  "quando_usar": [
+    "pagamento bancário"
+  ],
+  "prompt_curto": "Adicione Pagamento por boleto (Boleto payment) ao site: exibição do boleto com linha digitável e vencimento. Use quando precisar pagamento bancário. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

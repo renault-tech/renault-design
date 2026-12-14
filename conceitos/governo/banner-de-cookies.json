@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "banner-de-cookies",
+  "nome_pt": "Banner de cookies",
+  "nome_en": "Cookie banner",
+  "tipo": "bloco",
+  "categoria": "governo",
+  "camada": "B",
+  "origem": "pdf-base",
+  "sinonimos": [
+    "consentimento",
+    "LGPD"
+  ],
+  "descricao": "Aviso de consentimento de cookies com opções.",
+  "quando_usar": [
+    "conformidade com a LGPD"
+  ],
+  "prompt_curto": "Adicione Banner de cookies (Cookie banner) ao site: aviso de consentimento de cookies com opções. Use quando precisar conformidade com a LGPD. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14",
+  "especializacaoDe": "alerta-banner",
+  "parecidos": [
+    {
+      "id": "alerta-banner",
+      "diferenca": "O alerta informa; o banner de cookies pede consentimento e guarda a escolha."
+    }
+  ]
+}

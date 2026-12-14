@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "hero",
+  "nome_pt": "Seção principal",
+  "nome_en": "Hero section",
+  "tipo": "bloco",
+  "categoria": "marketing",
+  "camada": "B",
+  "origem": "pdf-base",
+  "sinonimos": [
+    "hero",
+    "topo da página",
+    "banner principal"
+  ],
+  "descricao": "Primeira área da página com título, texto e chamada.",
+  "quando_usar": [
+    "apresentar a proposta de valor"
+  ],
+  "prompt_curto": "Adicione Seção principal (Hero section) ao site: primeira área da página com título, texto e chamada. Use quando precisar apresentar a proposta de valor. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14",
+  "combina_com": [
+    "barra-de-anuncio",
+    "cabecalho-fixo",
+    "fileira-de-logos"
+  ]
+}

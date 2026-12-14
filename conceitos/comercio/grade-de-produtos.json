@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "grade-de-produtos",
+  "nome_pt": "Grade de produtos",
+  "nome_en": "Product grid",
+  "tipo": "bloco",
+  "categoria": "comercio",
+  "camada": "B",
+  "origem": "pdf-base",
+  "sinonimos": [
+    "vitrine",
+    "catálogo"
+  ],
+  "descricao": "Grade de cartões de produto.",
+  "quando_usar": [
+    "listar produtos"
+  ],
+  "prompt_curto": "Adicione Grade de produtos (Product grid) ao site: grade de cartões de produto. Use quando precisar listar produtos. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

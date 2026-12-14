@@ -1,0 +1,21 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "ordenacao",
+  "nome_pt": "Ordenação",
+  "nome_en": "Sort control",
+  "tipo": "componente",
+  "categoria": "busca-filtros",
+  "camada": "B",
+  "origem": "banco-lacuna",
+  "sinonimos": [
+    "ordenar por"
+  ],
+  "descricao": "Controle para escolher a ordem dos resultados.",
+  "quando_usar": [
+    "listas e resultados"
+  ],
+  "prompt_curto": "Adicione Ordenação (Sort control) ao site: controle para escolher a ordem dos resultados. Use quando precisar listas e resultados. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "campo-de-cep",
+  "nome_pt": "Campo de CEP",
+  "nome_en": "CEP field",
+  "tipo": "componente",
+  "categoria": "formularios-entrada",
+  "camada": "B",
+  "origem": "banco-lacuna",
+  "sinonimos": [
+    "buscar endereço por CEP",
+    "ViaCEP"
+  ],
+  "descricao": "Campo com máscara que preenche o endereço pelo CEP.",
+  "quando_usar": [
+    "endereços brasileiros"
+  ],
+  "prompt_curto": "Adicione Campo de CEP (CEP field) ao site: campo com máscara que preenche o endereço pelo CEP. Use quando precisar endereços brasileiros. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

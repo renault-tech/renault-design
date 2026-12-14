@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "lista",
+  "nome_pt": "Lista",
+  "nome_en": "List",
+  "tipo": "componente",
+  "categoria": "conteudo-midia",
+  "camada": "B",
+  "origem": "pdf-base",
+  "sinonimos": [
+    "itens em lista",
+    "list view"
+  ],
+  "descricao": "Itens organizados em linhas.",
+  "quando_usar": [
+    "conjuntos de itens sequenciais"
+  ],
+  "prompt_curto": "Adicione Lista (List) ao site: itens organizados em linhas. Use quando precisar conjuntos de itens sequenciais. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

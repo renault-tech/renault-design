@@ -1,0 +1,21 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "parallax",
+  "nome_pt": "Parallax",
+  "nome_en": "Parallax",
+  "tipo": "movimento",
+  "categoria": "movimento",
+  "camada": "B",
+  "origem": "banco-lacuna",
+  "sinonimos": [
+    "profundidade ao rolar"
+  ],
+  "descricao": "Camadas que se movem em velocidades diferentes.",
+  "quando_usar": [
+    "heroes e storytelling"
+  ],
+  "prompt_curto": "Adicione Parallax (Parallax) ao site: camadas que se movem em velocidades diferentes. Use quando precisar heroes e storytelling. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

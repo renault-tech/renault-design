@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "cartao-de-produto",
+  "nome_pt": "Cartão de produto",
+  "nome_en": "Product card",
+  "tipo": "componente",
+  "categoria": "comercio",
+  "camada": "B",
+  "origem": "pdf-base",
+  "sinonimos": [
+    "item da loja",
+    "card de produto"
+  ],
+  "descricao": "Card com foto, preço e botão de compra.",
+  "quando_usar": [
+    "vitrines de loja"
+  ],
+  "prompt_curto": "Adicione Cartão de produto (Product card) ao site: card com foto, preço e botão de compra. Use quando precisar vitrines de loja. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14",
+  "especializacaoDe": "card",
+  "parecidos": [
+    {
+      "id": "card",
+      "diferenca": "Card é genérico; o cartão de produto tem foto, preço e botão de compra."
+    }
+  ]
+}

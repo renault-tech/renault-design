@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "carrinho-lateral",
+  "nome_pt": "Carrinho lateral",
+  "nome_en": "Cart drawer",
+  "tipo": "componente",
+  "categoria": "comercio",
+  "camada": "B",
+  "origem": "pdf-base",
+  "sinonimos": [
+    "mini carrinho",
+    "sacola"
+  ],
+  "descricao": "Gaveta que mostra o carrinho sem sair da página.",
+  "quando_usar": [
+    "revisar itens rapidamente"
+  ],
+  "prompt_curto": "Adicione Carrinho lateral (Cart drawer) ao site: gaveta que mostra o carrinho sem sair da página. Use quando precisar revisar itens rapidamente. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

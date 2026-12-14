@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "etapas",
+  "nome_pt": "Etapas",
+  "nome_en": "Stepper",
+  "tipo": "componente",
+  "categoria": "navegacao",
+  "camada": "B",
+  "origem": "pdf-base",
+  "sinonimos": [
+    "passo a passo",
+    "wizard"
+  ],
+  "descricao": "Indicador de progresso em passos numerados.",
+  "quando_usar": [
+    "formulários e fluxos em várias fases"
+  ],
+  "prompt_curto": "Adicione Etapas (Stepper) ao site: indicador de progresso em passos numerados. Use quando precisar formulários e fluxos em várias fases. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

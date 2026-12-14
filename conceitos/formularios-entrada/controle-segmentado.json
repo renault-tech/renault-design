@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "controle-segmentado",
+  "nome_pt": "Controle segmentado",
+  "nome_en": "Segmented control",
+  "tipo": "componente",
+  "categoria": "formularios-entrada",
+  "camada": "B",
+  "origem": "pdf-base",
+  "sinonimos": [
+    "botões agrupados",
+    "toggle group"
+  ],
+  "descricao": "Grupo de botões que alterna entre visões exclusivas.",
+  "quando_usar": [
+    "alternar visualizações"
+  ],
+  "prompt_curto": "Adicione Controle segmentado (Segmented control) ao site: grupo de botões que alterna entre visões exclusivas. Use quando precisar alternar visualizações. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14",
+  "parecidos": [
+    {
+      "id": "abas",
+      "diferenca": "Abas trocam painéis de conteúdo; o controle segmentado troca o modo de uma visão."
+    }
+  ]
+}

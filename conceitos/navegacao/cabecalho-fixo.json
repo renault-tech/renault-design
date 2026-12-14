@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "cabecalho-fixo",
+  "nome_pt": "Cabeçalho fixo",
+  "nome_en": "Sticky header",
+  "tipo": "bloco",
+  "categoria": "navegacao",
+  "camada": "B",
+  "origem": "pdf-base",
+  "sinonimos": [
+    "header fixo",
+    "menu que acompanha"
+  ],
+  "descricao": "Cabeçalho que permanece visível ao rolar.",
+  "quando_usar": [
+    "navegação sempre acessível"
+  ],
+  "prompt_curto": "Adicione Cabeçalho fixo (Sticky header) ao site: cabeçalho que permanece visível ao rolar. Use quando precisar navegação sempre acessível. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14",
+  "especializacaoDe": "navbar",
+  "parecidos": [
+    {
+      "id": "navbar",
+      "diferenca": "Navbar é o menu; o cabeçalho fixo é a barra que acompanha a rolagem."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "anel-de-foco",
+  "nome_pt": "Indicador de foco",
+  "nome_en": "Focus ring",
+  "tipo": "estado",
+  "categoria": "acessibilidade",
+  "camada": "B",
+  "origem": "banco-lacuna",
+  "sinonimos": [
+    "outline",
+    "foco visível"
+  ],
+  "descricao": "Contorno visível no elemento focado por teclado.",
+  "quando_usar": [
+    "todo elemento interativo"
+  ],
+  "prompt_curto": "Adicione Indicador de foco (Focus ring) ao site: contorno visível no elemento focado por teclado. Use quando precisar todo elemento interativo. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

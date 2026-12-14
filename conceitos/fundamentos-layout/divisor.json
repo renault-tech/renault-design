@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "divisor",
+  "nome_pt": "Divisor",
+  "nome_en": "Divider",
+  "tipo": "componente",
+  "categoria": "fundamentos-layout",
+  "camada": "B",
+  "origem": "pdf-base",
+  "sinonimos": [
+    "linha separadora",
+    "hr"
+  ],
+  "descricao": "Linha fina que separa blocos de conteúdo.",
+  "quando_usar": [
+    "separar grupos visuais"
+  ],
+  "prompt_curto": "Adicione Divisor (Divider) ao site: linha fina que separa blocos de conteúdo. Use quando precisar separar grupos visuais. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

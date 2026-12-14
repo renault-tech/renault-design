@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "barra-do-aplicativo",
+  "nome_pt": "Barra do aplicativo",
+  "nome_en": "App bar",
+  "tipo": "componente",
+  "categoria": "navegacao",
+  "camada": "B",
+  "origem": "pdf-base",
+  "sinonimos": [
+    "top app bar",
+    "cabeçalho de app"
+  ],
+  "descricao": "Barra superior de app com título e ações.",
+  "quando_usar": [
+    "apps e telas internas"
+  ],
+  "prompt_curto": "Adicione Barra do aplicativo (App bar) ao site: barra superior de app com título e ações. Use quando precisar apps e telas internas. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14",
+  "parecidos": [
+    {
+      "id": "navbar",
+      "diferenca": "Navbar serve sites; a barra do aplicativo traz título da tela e ações em apps."
+    }
+  ]
+}

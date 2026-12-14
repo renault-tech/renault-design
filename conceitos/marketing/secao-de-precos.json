@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "secao-de-precos",
+  "nome_pt": "Seção de preços",
+  "nome_en": "Pricing section",
+  "tipo": "bloco",
+  "categoria": "marketing",
+  "camada": "B",
+  "origem": "pdf-base",
+  "sinonimos": [
+    "planos",
+    "tabela de preços"
+  ],
+  "descricao": "Planos lado a lado com valores e benefícios.",
+  "quando_usar": [
+    "apresentar planos"
+  ],
+  "prompt_curto": "Adicione Seção de preços (Pricing section) ao site: planos lado a lado com valores e benefícios. Use quando precisar apresentar planos. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14",
+  "combina_com": [
+    "tabela-de-comparacao",
+    "faq"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "fileira-de-logos",
+  "nome_pt": "Fileira de logos",
+  "nome_en": "Logo cloud",
+  "tipo": "bloco",
+  "categoria": "marketing",
+  "camada": "B",
+  "origem": "pdf-base",
+  "sinonimos": [
+    "clientes",
+    "marcas parceiras"
+  ],
+  "descricao": "Faixa com logotipos de clientes ou parceiros.",
+  "quando_usar": [
+    "gerar confiança"
+  ],
+  "prompt_curto": "Adicione Fileira de logos (Logo cloud) ao site: faixa com logotipos de clientes ou parceiros. Use quando precisar gerar confiança. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

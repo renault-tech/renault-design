@@ -1,0 +1,21 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "erro-de-campo",
+  "nome_pt": "Erro de validação de campo",
+  "nome_en": "Inline validation",
+  "tipo": "estado",
+  "categoria": "feedback-estados",
+  "camada": "B",
+  "origem": "banco-lacuna",
+  "sinonimos": [
+    "mensagem de erro no campo"
+  ],
+  "descricao": "Mensagem junto ao campo explicando o erro.",
+  "quando_usar": [
+    "formulários"
+  ],
+  "prompt_curto": "Adicione Erro de validação de campo (Inline validation) ao site: mensagem junto ao campo explicando o erro. Use quando precisar formulários. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

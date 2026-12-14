@@ -1,0 +1,46 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Registro canônico de conceito de interface (atlas.registro/1)",
+  "type": "object",
+  "required": ["schemaVersion", "id", "nome_pt", "nome_en", "tipo", "categoria", "descricao", "quando_usar", "prompt_curto", "fontes", "origem", "status_editorial"],
+  "properties": {
+    "schemaVersion": { "const": "atlas.registro/1" },
+    "id": { "type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$" },
+    "nome_pt": { "type": "string" },
+    "nome_en": { "type": "string" },
+    "tipo": { "enum": ["componente", "bloco", "padrao", "pagina", "fluxo", "layout", "estado", "movimento", "token", "asset"] },
+    "categoria": { "type": "string", "description": "id em schemas/taxonomia.json" },
+    "contextos": { "type": "array", "items": { "type": "string" } },
+    "camada": { "enum": ["A", "B"], "description": "A = item estrela completo; B = versão enxuta" },
+    "origem": { "enum": ["pdf-base", "banco-lacuna"] },
+    "sinonimos": { "type": "array", "items": { "type": "string" } },
+    "termos_de_busca": { "type": "array", "items": { "type": "string" } },
+    "descricao": { "type": "string" },
+    "quando_usar": { "type": "array", "items": { "type": "string" } },
+    "quando_evitar": { "type": "array", "items": { "type": "string" } },
+    "anatomia": { "type": "array", "items": { "type": "string" } },
+    "variantes": { "type": "array", "items": { "type": "object", "required": ["id", "nome"], "properties": { "id": { "type": "string" }, "nome": { "type": "string" }, "descricao": { "type": "string" } } } },
+    "estados": { "type": "array", "items": { "type": "string" } },
+    "comportamento": { "type": "array", "items": { "type": "string" } },
+    "responsividade": { "type": "array", "items": { "type": "string" } },
+    "acessibilidade": { "type": "object", "properties": { "teclado": { "type": "array", "items": { "type": "string" } }, "foco": { "type": "array", "items": { "type": "string" } }, "nome_acessivel": { "type": "string" } } },
+    "movimento": { "type": "object", "properties": { "descricao": { "type": "string" }, "movimento_reduzido": { "type": "string" } } },
+    "especializacaoDe": { "type": "string", "description": "id do conceito mais geral" },
+    "parecidos": { "type": "array", "items": { "type": "object", "required": ["id", "diferenca"], "properties": { "id": { "type": "string" }, "diferenca": { "type": "string" } } } },
+    "combina_com": { "type": "array", "items": { "type": "string" } },
+    "propriedades": {
+      "type": "object",
+      "description": "Esquema de propriedades editáveis (só camada A).",
+      "properties": {
+        "posicao": { "type": "object", "properties": { "modos": { "type": "array", "items": { "enum": ["fluxo", "fixo", "absoluto", "sticky"] } }, "ancoras": { "type": "array", "items": { "enum": ["topo-esq", "topo-centro", "topo-dir", "meio-esq", "centro", "meio-dir", "base-esq", "base-centro", "base-dir"] } } } },
+        "campos": { "type": "array", "items": { "type": "object", "required": ["chave", "rotulo", "tipo", "padrao"], "properties": { "chave": { "type": "string" }, "rotulo": { "type": "string" }, "tipo": { "enum": ["texto", "cor", "numero", "opcao", "booleano"] }, "padrao": {}, "min": { "type": "number" }, "max": { "type": "number" }, "passo": { "type": "number" }, "unidade": { "type": "string" }, "opcoes": { "type": "array", "items": { "type": "string" } } } } }
+      }
+    },
+    "previa": { "type": "object", "properties": { "tipo": { "enum": ["svg", "css", "html"] }, "texto_alternativo": { "type": "string" } } },
+    "prompt_curto": { "type": "string" },
+    "prompt_completo": { "type": "string" },
+    "fontes": { "type": "array", "items": { "type": "object", "required": ["nome", "url", "papel", "conferido_em"], "properties": { "nome": { "type": "string" }, "url": { "type": "string" }, "papel": { "enum": ["normativa", "implementacao", "bloco", "padrao_ux", "referencia_visual", "asset", "pesquisa"] }, "conferido_em": { "type": "string" }, "licenca_codigo": { "type": "string" }, "licenca_documentacao": { "type": "string" }, "observacoes": { "type": "string" } } } },
+    "status_editorial": { "enum": ["rascunho", "revisado", "verificado", "desatualizado"] },
+    "atualizado_em": { "type": "string" }
+  }
+}

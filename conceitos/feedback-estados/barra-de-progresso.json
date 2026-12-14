@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "barra-de-progresso",
+  "nome_pt": "Barra de progresso",
+  "nome_en": "Progress bar",
+  "tipo": "componente",
+  "categoria": "feedback-estados",
+  "camada": "B",
+  "origem": "pdf-base",
+  "sinonimos": [
+    "progresso",
+    "loading bar"
+  ],
+  "descricao": "Barra que mostra quanto de uma tarefa já foi concluído.",
+  "quando_usar": [
+    "uploads e tarefas com porcentagem conhecida"
+  ],
+  "prompt_curto": "Adicione Barra de progresso (Progress bar) ao site: barra que mostra quanto de uma tarefa já foi concluído. Use quando precisar uploads e tarefas com porcentagem conhecida. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14",
+  "parecidos": [
+    {
+      "id": "spinner",
+      "diferenca": "Spinner não informa quanto falta; a barra mostra a porcentagem."
+    }
+  ]
+}

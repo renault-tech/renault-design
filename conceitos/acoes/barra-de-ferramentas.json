@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "barra-de-ferramentas",
+  "nome_pt": "Barra de ferramentas",
+  "nome_en": "Toolbar",
+  "tipo": "componente",
+  "categoria": "acoes",
+  "camada": "B",
+  "origem": "pdf-base",
+  "sinonimos": [
+    "toolbar",
+    "barra de ações"
+  ],
+  "descricao": "Faixa com ações agrupadas relacionadas.",
+  "quando_usar": [
+    "editores e listas com ações em lote"
+  ],
+  "prompt_curto": "Adicione Barra de ferramentas (Toolbar) ao site: faixa com ações agrupadas relacionadas. Use quando precisar editores e listas com ações em lote. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

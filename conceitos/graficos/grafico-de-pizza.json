@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "grafico-de-pizza",
+  "nome_pt": "Gráfico de pizza",
+  "nome_en": "Pie / donut chart",
+  "tipo": "componente",
+  "categoria": "graficos",
+  "camada": "B",
+  "origem": "banco-lacuna",
+  "sinonimos": [
+    "rosca",
+    "proporção"
+  ],
+  "descricao": "Fatias que mostram partes de um todo.",
+  "quando_usar": [
+    "poucas partes de um total"
+  ],
+  "prompt_curto": "Adicione Gráfico de pizza (Pie / donut chart) ao site: fatias que mostram partes de um todo. Use quando precisar poucas partes de um total. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

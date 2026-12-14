@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "login-social",
+  "nome_pt": "Login social",
+  "nome_en": "Social login",
+  "tipo": "componente",
+  "categoria": "autenticacao-conta",
+  "camada": "B",
+  "origem": "banco-lacuna",
+  "sinonimos": [
+    "entrar com Google"
+  ],
+  "descricao": "Botões para entrar com contas externas.",
+  "quando_usar": [
+    "reduzir atrito no cadastro"
+  ],
+  "prompt_curto": "Adicione Login social (Social login) ao site: botões para entrar com contas externas. Use quando precisar reduzir atrito no cadastro. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14",
+  "especializacaoDe": "pagina-de-login",
+  "parecidos": [
+    {
+      "id": "pagina-de-login",
+      "diferenca": "A página de login é a tela inteira; o login social é só o botão de contas externas."
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "estado-vazio",
+  "nome_pt": "Estado vazio",
+  "nome_en": "Empty state",
+  "tipo": "estado",
+  "categoria": "feedback-estados",
+  "camada": "B",
+  "origem": "pdf-base",
+  "sinonimos": [
+    "sem resultados",
+    "nada aqui ainda"
+  ],
+  "descricao": "Tela ou área explicando que não há conteúdo e o que fazer.",
+  "quando_usar": [
+    "listas vazias e buscas sem resultado"
+  ],
+  "prompt_curto": "Adicione Estado vazio (Empty state) ao site: tela ou área explicando que não há conteúdo e o que fazer. Use quando precisar listas vazias e buscas sem resultado. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14",
+  "parecidos": [
+    {
+      "id": "estado-de-erro",
+      "diferenca": "Estado vazio não tem dados ainda; o de erro é uma falha ao carregar."
+    }
+  ]
+}

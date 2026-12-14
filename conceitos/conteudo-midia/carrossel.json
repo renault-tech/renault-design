@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "carrossel",
+  "nome_pt": "Carrossel",
+  "nome_en": "Carousel",
+  "tipo": "componente",
+  "categoria": "conteudo-midia",
+  "camada": "B",
+  "origem": "pdf-base",
+  "sinonimos": [
+    "slider de imagens",
+    "galeria deslizante"
+  ],
+  "descricao": "Itens que passam lateralmente, um grupo por vez.",
+  "quando_usar": [
+    "destaques e galerias curtas"
+  ],
+  "prompt_curto": "Adicione Carrossel (Carousel) ao site: itens que passam lateralmente, um grupo por vez. Use quando precisar destaques e galerias curtas. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

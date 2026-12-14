@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "cartao-de-indicador",
+  "nome_pt": "Cartão de indicador",
+  "nome_en": "KPI card",
+  "tipo": "componente",
+  "categoria": "dados-dashboards",
+  "camada": "B",
+  "origem": "pdf-base",
+  "sinonimos": [
+    "métrica",
+    "stat card"
+  ],
+  "descricao": "Cartão com um número-chave e variação.",
+  "quando_usar": [
+    "resumo de métricas"
+  ],
+  "prompt_curto": "Adicione Cartão de indicador (KPI card) ao site: cartão com um número-chave e variação. Use quando precisar resumo de métricas. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

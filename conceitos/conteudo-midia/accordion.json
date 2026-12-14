@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "accordion",
+  "nome_pt": "Sanfona",
+  "nome_en": "Accordion",
+  "tipo": "componente",
+  "categoria": "conteudo-midia",
+  "camada": "B",
+  "origem": "pdf-base",
+  "sinonimos": [
+    "expansível",
+    "collapse"
+  ],
+  "descricao": "Seções que abrem e fecham mostrando conteúdo.",
+  "quando_usar": [
+    "perguntas frequentes e detalhes opcionais"
+  ],
+  "prompt_curto": "Adicione Sanfona (Accordion) ao site: seções que abrem e fecham mostrando conteúdo. Use quando precisar perguntas frequentes e detalhes opcionais. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

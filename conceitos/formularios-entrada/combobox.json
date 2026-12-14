@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "combobox",
+  "nome_pt": "Campo com sugestões",
+  "nome_en": "Combobox / Autocomplete",
+  "tipo": "componente",
+  "categoria": "formularios-entrada",
+  "camada": "B",
+  "origem": "pdf-base",
+  "sinonimos": [
+    "autocomplete",
+    "busca com lista"
+  ],
+  "descricao": "Campo de texto com lista de sugestões filtradas.",
+  "quando_usar": [
+    "escolher entre muitas opções"
+  ],
+  "prompt_curto": "Adicione Campo com sugestões (Combobox / Autocomplete) ao site: campo de texto com lista de sugestões filtradas. Use quando precisar escolher entre muitas opções. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14",
+  "parecidos": [
+    {
+      "id": "dropdown",
+      "diferenca": "Dropdown escolhe de uma lista fechada; combobox permite digitar e filtrar."
+    }
+  ]
+}

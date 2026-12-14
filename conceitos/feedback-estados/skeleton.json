@@ -1,0 +1,27 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "skeleton",
+  "nome_pt": "Esqueleto de carregamento",
+  "nome_en": "Skeleton",
+  "tipo": "estado",
+  "categoria": "feedback-estados",
+  "camada": "B",
+  "origem": "pdf-base",
+  "sinonimos": [
+    "placeholder de carregamento"
+  ],
+  "descricao": "Silhueta cinza do conteúdo enquanto ele carrega.",
+  "quando_usar": [
+    "carregar listas e cards sem salto de layout"
+  ],
+  "prompt_curto": "Adicione Esqueleto de carregamento (Skeleton) ao site: silhueta cinza do conteúdo enquanto ele carrega. Use quando precisar carregar listas e cards sem salto de layout. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14",
+  "parecidos": [
+    {
+      "id": "spinner",
+      "diferenca": "Spinner indica espera genérica; o esqueleto mostra a forma do conteúdo que vem."
+    }
+  ]
+}

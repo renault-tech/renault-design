@@ -1,0 +1,27 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "cartao-de-hover",
+  "nome_pt": "Cartão de hover",
+  "nome_en": "Hover card",
+  "tipo": "componente",
+  "categoria": "sobreposicoes",
+  "camada": "B",
+  "origem": "pdf-base",
+  "sinonimos": [
+    "prévia ao passar o mouse"
+  ],
+  "descricao": "Cartão com prévia que surge ao passar o mouse.",
+  "quando_usar": [
+    "prévia de perfil ou link"
+  ],
+  "prompt_curto": "Adicione Cartão de hover (Hover card) ao site: cartão com prévia que surge ao passar o mouse. Use quando precisar prévia de perfil ou link. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14",
+  "parecidos": [
+    {
+      "id": "popover",
+      "diferenca": "Popover abre por clique; o cartão de hover abre ao passar o mouse e é só prévia."
+    }
+  ]
+}

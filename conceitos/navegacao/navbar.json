@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "navbar",
+  "nome_pt": "Barra de navegação",
+  "nome_en": "Navbar",
+  "tipo": "componente",
+  "categoria": "navegacao",
+  "camada": "B",
+  "origem": "pdf-base",
+  "sinonimos": [
+    "menu superior",
+    "header de menu"
+  ],
+  "descricao": "Barra no topo com logo e links principais.",
+  "quando_usar": [
+    "navegação principal do site"
+  ],
+  "prompt_curto": "Adicione Barra de navegação (Navbar) ao site: barra no topo com logo e links principais. Use quando precisar navegação principal do site. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14",
+  "parecidos": [
+    {
+      "id": "cabecalho-fixo",
+      "diferenca": "Navbar é o menu; o cabeçalho fixo é a barra que acompanha a rolagem."
+    },
+    {
+      "id": "barra-do-aplicativo",
+      "diferenca": "Navbar serve sites; a barra do aplicativo traz título da tela e ações em apps."
+    }
+  ]
+}

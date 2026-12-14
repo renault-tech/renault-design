@@ -1,0 +1,21 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "skip-link",
+  "nome_pt": "Link de pular conteúdo",
+  "nome_en": "Skip link",
+  "tipo": "componente",
+  "categoria": "acessibilidade",
+  "camada": "B",
+  "origem": "banco-lacuna",
+  "sinonimos": [
+    "pular para o conteúdo"
+  ],
+  "descricao": "Link invisível até o foco que leva direto ao conteúdo principal.",
+  "quando_usar": [
+    "permitir pular menus repetidos por teclado"
+  ],
+  "prompt_curto": "Adicione Link de pular conteúdo (Skip link) ao site: link invisível até o foco que leva direto ao conteúdo principal. Use quando precisar permitir pular menus repetidos por teclado. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

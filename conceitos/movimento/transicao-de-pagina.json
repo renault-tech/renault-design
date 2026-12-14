@@ -1,0 +1,21 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "transicao-de-pagina",
+  "nome_pt": "Transição de página",
+  "nome_en": "Page transition",
+  "tipo": "movimento",
+  "categoria": "movimento",
+  "camada": "B",
+  "origem": "banco-lacuna",
+  "sinonimos": [
+    "navegação animada"
+  ],
+  "descricao": "Animação ao trocar de página ou tela.",
+  "quando_usar": [
+    "apps e sites de portfólio"
+  ],
+  "prompt_curto": "Adicione Transição de página (Page transition) ao site: animação ao trocar de página ou tela. Use quando precisar apps e sites de portfólio. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

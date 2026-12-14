@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "avaliacao-estrelas",
+  "nome_pt": "Avaliação por estrelas",
+  "nome_en": "Star rating",
+  "tipo": "componente",
+  "categoria": "formularios-entrada",
+  "camada": "B",
+  "origem": "pdf-base",
+  "sinonimos": [
+    "rating",
+    "nota"
+  ],
+  "descricao": "Estrelas para dar ou exibir uma nota.",
+  "quando_usar": [
+    "avaliações de produtos e serviços"
+  ],
+  "prompt_curto": "Adicione Avaliação por estrelas (Star rating) ao site: estrelas para dar ou exibir uma nota. Use quando precisar avaliações de produtos e serviços. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

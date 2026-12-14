@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "bottom-sheet",
+  "nome_pt": "Painel inferior",
+  "nome_en": "Bottom sheet",
+  "tipo": "componente",
+  "categoria": "sobreposicoes",
+  "camada": "B",
+  "origem": "pdf-base",
+  "sinonimos": [
+    "folha inferior",
+    "sheet"
+  ],
+  "descricao": "Painel que sobe da base da tela no celular.",
+  "quando_usar": [
+    "ações e opções no celular"
+  ],
+  "prompt_curto": "Adicione Painel inferior (Bottom sheet) ao site: painel que sobe da base da tela no celular. Use quando precisar ações e opções no celular. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14",
+  "parecidos": [
+    {
+      "id": "modal",
+      "diferenca": "Modal fica centralizado; o painel inferior sobe da base e é típico de celular."
+    }
+  ]
+}

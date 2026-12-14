@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "chip-tag",
+  "nome_pt": "Chip / Tag",
+  "nome_en": "Chip / Tag",
+  "tipo": "componente",
+  "categoria": "conteudo-midia",
+  "camada": "B",
+  "origem": "pdf-base",
+  "sinonimos": [
+    "etiqueta",
+    "pílula"
+  ],
+  "descricao": "Rótulo compacto para filtro, categoria ou valor.",
+  "quando_usar": [
+    "filtros ativos e categorias"
+  ],
+  "prompt_curto": "Adicione Chip / Tag (Chip / Tag) ao site: rótulo compacto para filtro, categoria ou valor. Use quando precisar filtros ativos e categorias. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

@@ -1,0 +1,21 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "secao-de-contato",
+  "nome_pt": "Seção de contato",
+  "nome_en": "Contact section",
+  "tipo": "bloco",
+  "categoria": "marketing",
+  "camada": "B",
+  "origem": "pdf-base",
+  "sinonimos": [
+    "fale conosco"
+  ],
+  "descricao": "Dados de contato, formulário e mapa.",
+  "quando_usar": [
+    "oferecer canais de contato"
+  ],
+  "prompt_curto": "Adicione Seção de contato (Contact section) ao site: dados de contato, formulário e mapa. Use quando precisar oferecer canais de contato. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

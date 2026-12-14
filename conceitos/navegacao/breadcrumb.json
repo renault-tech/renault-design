@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "breadcrumb",
+  "nome_pt": "Trilha de navegação",
+  "nome_en": "Breadcrumb",
+  "tipo": "componente",
+  "categoria": "navegacao",
+  "camada": "B",
+  "origem": "pdf-base",
+  "sinonimos": [
+    "migalhas de pão",
+    "caminho"
+  ],
+  "descricao": "Linha que mostra onde a pessoa está na hierarquia do site.",
+  "quando_usar": [
+    "sites com muitos níveis"
+  ],
+  "prompt_curto": "Adicione Trilha de navegação (Breadcrumb) ao site: linha que mostra onde a pessoa está na hierarquia do site. Use quando precisar sites com muitos níveis. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

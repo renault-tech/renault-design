@@ -1,0 +1,21 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "frete-e-prazo",
+  "nome_pt": "Cálculo de frete",
+  "nome_en": "Shipping estimator",
+  "tipo": "componente",
+  "categoria": "comercio",
+  "camada": "B",
+  "origem": "banco-lacuna",
+  "sinonimos": [
+    "prazo de entrega"
+  ],
+  "descricao": "Calcula frete e prazo pelo CEP.",
+  "quando_usar": [
+    "páginas de produto e carrinho"
+  ],
+  "prompt_curto": "Adicione Cálculo de frete (Shipping estimator) ao site: calcula frete e prazo pelo CEP. Use quando precisar páginas de produto e carrinho. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

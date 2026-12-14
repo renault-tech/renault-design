@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "bloco-de-codigo",
+  "nome_pt": "Bloco de código",
+  "nome_en": "Code block",
+  "tipo": "componente",
+  "categoria": "conteudo-midia",
+  "camada": "B",
+  "origem": "pdf-base",
+  "sinonimos": [
+    "snippet",
+    "código formatado"
+  ],
+  "descricao": "Trecho de código com destaque e botão de copiar.",
+  "quando_usar": [
+    "documentação técnica"
+  ],
+  "prompt_curto": "Adicione Bloco de código (Code block) ao site: trecho de código com destaque e botão de copiar. Use quando precisar documentação técnica. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

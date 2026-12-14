@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "quadro-kanban",
+  "nome_pt": "Quadro Kanban",
+  "nome_en": "Kanban board",
+  "tipo": "componente",
+  "categoria": "admin-saas",
+  "camada": "B",
+  "origem": "pdf-base",
+  "sinonimos": [
+    "colunas de tarefas",
+    "board"
+  ],
+  "descricao": "Colunas de cards que representam etapas de trabalho.",
+  "quando_usar": [
+    "gestão de tarefas"
+  ],
+  "prompt_curto": "Adicione Quadro Kanban (Kanban board) ao site: colunas de cards que representam etapas de trabalho. Use quando precisar gestão de tarefas. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

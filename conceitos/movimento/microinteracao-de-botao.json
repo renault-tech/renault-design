@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "microinteracao-de-botao",
+  "nome_pt": "Microinteração de botão",
+  "nome_en": "Button micro-interaction",
+  "tipo": "movimento",
+  "categoria": "movimento",
+  "camada": "B",
+  "origem": "banco-lacuna",
+  "sinonimos": [
+    "hover",
+    "press"
+  ],
+  "descricao": "Resposta visual sutil ao passar o mouse e clicar.",
+  "quando_usar": [
+    "dar retorno ao toque"
+  ],
+  "prompt_curto": "Adicione Microinteração de botão (Button micro-interaction) ao site: resposta visual sutil ao passar o mouse e clicar. Use quando precisar dar retorno ao toque. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

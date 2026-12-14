@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "mapa-de-calor",
+  "nome_pt": "Mapa de calor",
+  "nome_en": "Heatmap",
+  "tipo": "componente",
+  "categoria": "graficos",
+  "camada": "B",
+  "origem": "banco-lacuna",
+  "sinonimos": [
+    "heat map",
+    "intensidade"
+  ],
+  "descricao": "Grade colorida pela intensidade dos valores.",
+  "quando_usar": [
+    "padrões em duas dimensões"
+  ],
+  "prompt_curto": "Adicione Mapa de calor (Heatmap) ao site: grade colorida pela intensidade dos valores. Use quando precisar padrões em duas dimensões. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

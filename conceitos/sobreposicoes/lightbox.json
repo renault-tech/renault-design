@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "lightbox",
+  "nome_pt": "Lightbox",
+  "nome_en": "Lightbox",
+  "tipo": "componente",
+  "categoria": "sobreposicoes",
+  "camada": "B",
+  "origem": "pdf-base",
+  "sinonimos": [
+    "ampliar imagem",
+    "visualizador"
+  ],
+  "descricao": "Imagem ampliada sobre fundo escurecido.",
+  "quando_usar": [
+    "ver fotos em tamanho grande"
+  ],
+  "prompt_curto": "Adicione Lightbox (Lightbox) ao site: imagem ampliada sobre fundo escurecido. Use quando precisar ver fotos em tamanho grande. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

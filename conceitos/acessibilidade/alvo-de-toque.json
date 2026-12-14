@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "alvo-de-toque",
+  "nome_pt": "Alvo de toque mínimo",
+  "nome_en": "Touch target",
+  "tipo": "padrao",
+  "categoria": "acessibilidade",
+  "camada": "B",
+  "origem": "banco-lacuna",
+  "sinonimos": [
+    "44 px",
+    "área clicável"
+  ],
+  "descricao": "Tamanho mínimo da área tocável em telas sensíveis.",
+  "quando_usar": [
+    "botões e links no celular"
+  ],
+  "prompt_curto": "Adicione Alvo de toque mínimo (Touch target) ao site: tamanho mínimo da área tocável em telas sensíveis. Use quando precisar botões e links no celular. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

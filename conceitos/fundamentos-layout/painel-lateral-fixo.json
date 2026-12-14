@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "painel-lateral-fixo",
+  "nome_pt": "Painel lateral fixo",
+  "nome_en": "Side panel",
+  "tipo": "layout",
+  "categoria": "fundamentos-layout",
+  "camada": "B",
+  "origem": "pdf-base",
+  "sinonimos": [
+    "coluna de detalhes"
+  ],
+  "descricao": "Painel lateral que divide a tela com o conteúdo.",
+  "quando_usar": [
+    "detalhes ao lado de uma lista"
+  ],
+  "prompt_curto": "Adicione Painel lateral fixo (Side panel) ao site: painel lateral que divide a tela com o conteúdo. Use quando precisar detalhes ao lado de uma lista. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14",
+  "especializacaoDe": "drawer",
+  "parecidos": [
+    {
+      "id": "drawer",
+      "diferenca": "A gaveta cobre a página e fecha; o painel lateral fixo divide a tela e fica aberto."
+    }
+  ]
+}

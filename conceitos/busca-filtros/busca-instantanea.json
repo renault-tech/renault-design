@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "busca-instantanea",
+  "nome_pt": "Busca instantânea",
+  "nome_en": "Instant search",
+  "tipo": "padrao",
+  "categoria": "busca-filtros",
+  "camada": "B",
+  "origem": "banco-lacuna",
+  "sinonimos": [
+    "resultados enquanto digita",
+    "search as you type"
+  ],
+  "descricao": "Resultados que atualizam a cada tecla.",
+  "quando_usar": [
+    "catálogos grandes"
+  ],
+  "prompt_curto": "Adicione Busca instantânea (Instant search) ao site: resultados que atualizam a cada tecla. Use quando precisar catálogos grandes. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

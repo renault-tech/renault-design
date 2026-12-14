@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "legenda-de-grafico",
+  "nome_pt": "Legenda de gráfico",
+  "nome_en": "Chart legend",
+  "tipo": "componente",
+  "categoria": "graficos",
+  "camada": "B",
+  "origem": "banco-lacuna",
+  "sinonimos": [
+    "legenda",
+    "chave de cores"
+  ],
+  "descricao": "Explica o que cada cor ou série representa.",
+  "quando_usar": [
+    "gráficos com várias séries"
+  ],
+  "prompt_curto": "Adicione Legenda de gráfico (Chart legend) ao site: explica o que cada cor ou série representa. Use quando precisar gráficos com várias séries. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

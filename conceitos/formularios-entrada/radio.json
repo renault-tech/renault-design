@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "radio",
+  "nome_pt": "Botão de opção",
+  "nome_en": "Radio button",
+  "tipo": "componente",
+  "categoria": "formularios-entrada",
+  "camada": "B",
+  "origem": "pdf-base",
+  "sinonimos": [
+    "radio",
+    "escolha única"
+  ],
+  "descricao": "Círculos onde só uma opção do grupo fica marcada.",
+  "quando_usar": [
+    "escolha única entre poucas opções"
+  ],
+  "prompt_curto": "Adicione Botão de opção (Radio button) ao site: círculos onde só uma opção do grupo fica marcada. Use quando precisar escolha única entre poucas opções. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "link",
+  "nome_pt": "Link",
+  "nome_en": "Link",
+  "tipo": "componente",
+  "categoria": "acoes",
+  "camada": "B",
+  "origem": "pdf-base",
+  "sinonimos": [
+    "hiperlink",
+    "âncora"
+  ],
+  "descricao": "Texto clicável que leva a outra página ou seção.",
+  "quando_usar": [
+    "navegar sem disparar ação"
+  ],
+  "prompt_curto": "Adicione Link (Link) ao site: texto clicável que leva a outra página ou seção. Use quando precisar navegar sem disparar ação. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

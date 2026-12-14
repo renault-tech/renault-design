@@ -1,0 +1,21 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "perfil-de-conta",
+  "nome_pt": "Página de perfil",
+  "nome_en": "Account settings",
+  "tipo": "pagina",
+  "categoria": "autenticacao-conta",
+  "camada": "B",
+  "origem": "banco-lacuna",
+  "sinonimos": [
+    "configurações da conta"
+  ],
+  "descricao": "Página para editar dados, segurança e preferências.",
+  "quando_usar": [
+    "áreas logadas"
+  ],
+  "prompt_curto": "Adicione Página de perfil (Account settings) ao site: página para editar dados, segurança e preferências. Use quando precisar áreas logadas. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

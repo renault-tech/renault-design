@@ -1,0 +1,21 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "lottie-animacao",
+  "nome_pt": "Animação Lottie",
+  "nome_en": "Lottie animation",
+  "tipo": "movimento",
+  "categoria": "movimento",
+  "camada": "B",
+  "origem": "banco-lacuna",
+  "sinonimos": [
+    "animação vetorial"
+  ],
+  "descricao": "Animação vetorial leve em JSON.",
+  "quando_usar": [
+    "loaders e ilustrações animadas"
+  ],
+  "prompt_curto": "Adicione Animação Lottie (Lottie animation) ao site: animação vetorial leve em JSON. Use quando precisar loaders e ilustrações animadas. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

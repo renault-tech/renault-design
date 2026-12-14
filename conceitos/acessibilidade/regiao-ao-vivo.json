@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "regiao-ao-vivo",
+  "nome_pt": "Região ao vivo",
+  "nome_en": "Live region",
+  "tipo": "padrao",
+  "categoria": "acessibilidade",
+  "camada": "B",
+  "origem": "banco-lacuna",
+  "sinonimos": [
+    "aria-live",
+    "anúncio para leitor de tela"
+  ],
+  "descricao": "Área cujas mudanças são lidas por leitores de tela.",
+  "quando_usar": [
+    "toasts, erros e status"
+  ],
+  "prompt_curto": "Adicione Região ao vivo (Live region) ao site: área cujas mudanças são lidas por leitores de tela. Use quando precisar toasts, erros e status. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

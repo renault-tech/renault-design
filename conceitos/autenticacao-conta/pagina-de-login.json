@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "pagina-de-login",
+  "nome_pt": "Login / cadastro",
+  "nome_en": "Login / sign-up page",
+  "tipo": "pagina",
+  "categoria": "autenticacao-conta",
+  "camada": "B",
+  "origem": "pdf-base",
+  "sinonimos": [
+    "entrar",
+    "criar conta"
+  ],
+  "descricao": "Página para entrar ou criar conta.",
+  "quando_usar": [
+    "acesso a áreas restritas"
+  ],
+  "prompt_curto": "Adicione Login / cadastro (Login / sign-up page) ao site: página para entrar ou criar conta. Use quando precisar acesso a áreas restritas. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14",
+  "parecidos": [
+    {
+      "id": "login-social",
+      "diferenca": "A página de login é a tela inteira; o login social é só o botão de contas externas."
+    }
+  ]
+}

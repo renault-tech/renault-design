@@ -1,0 +1,21 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "container",
+  "nome_pt": "Contêiner",
+  "nome_en": "Container",
+  "tipo": "layout",
+  "categoria": "fundamentos-layout",
+  "camada": "B",
+  "origem": "banco-lacuna",
+  "sinonimos": [
+    "largura máxima"
+  ],
+  "descricao": "Área com largura máxima e margens laterais.",
+  "quando_usar": [
+    "limitar a largura de leitura"
+  ],
+  "prompt_curto": "Adicione Contêiner (Container) ao site: área com largura máxima e margens laterais. Use quando precisar limitar a largura de leitura. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

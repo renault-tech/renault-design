@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "campo-de-cpf-cnpj",
+  "nome_pt": "Campo de CPF/CNPJ",
+  "nome_en": "CPF/CNPJ field",
+  "tipo": "componente",
+  "categoria": "formularios-entrada",
+  "camada": "B",
+  "origem": "banco-lacuna",
+  "sinonimos": [
+    "documento brasileiro",
+    "máscara de CPF"
+  ],
+  "descricao": "Campo com máscara e validação de CPF ou CNPJ.",
+  "quando_usar": [
+    "cadastros no Brasil"
+  ],
+  "prompt_curto": "Adicione Campo de CPF/CNPJ (CPF/CNPJ field) ao site: campo com máscara e validação de CPF ou CNPJ. Use quando precisar cadastros no Brasil. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

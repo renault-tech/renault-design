@@ -1,0 +1,21 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "grade-de-servicos",
+  "nome_pt": "Grade de serviços",
+  "nome_en": "Services grid",
+  "tipo": "bloco",
+  "categoria": "marketing",
+  "camada": "B",
+  "origem": "pdf-base",
+  "sinonimos": [
+    "o que fazemos"
+  ],
+  "descricao": "Cards que listam serviços oferecidos.",
+  "quando_usar": [
+    "apresentar serviços"
+  ],
+  "prompt_curto": "Adicione Grade de serviços (Services grid) ao site: cards que listam serviços oferecidos. Use quando precisar apresentar serviços. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

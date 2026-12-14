@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "animacao-de-entrada",
+  "nome_pt": "Animação de entrada",
+  "nome_en": "Entrance animation",
+  "tipo": "movimento",
+  "categoria": "movimento",
+  "camada": "B",
+  "origem": "banco-lacuna",
+  "sinonimos": [
+    "fade in",
+    "aparecer ao rolar"
+  ],
+  "descricao": "Elemento que surge com fade ou deslize.",
+  "quando_usar": [
+    "dar ritmo à leitura"
+  ],
+  "prompt_curto": "Adicione Animação de entrada (Entrance animation) ao site: elemento que surge com fade ou deslize. Use quando precisar dar ritmo à leitura. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

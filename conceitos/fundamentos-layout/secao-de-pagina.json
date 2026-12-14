@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "secao-de-pagina",
+  "nome_pt": "Seção de página",
+  "nome_en": "Page section",
+  "tipo": "layout",
+  "categoria": "fundamentos-layout",
+  "camada": "B",
+  "origem": "banco-lacuna",
+  "sinonimos": [
+    "bloco de página",
+    "faixa"
+  ],
+  "descricao": "Faixa horizontal com espaçamento próprio.",
+  "quando_usar": [
+    "estruturar páginas"
+  ],
+  "prompt_curto": "Adicione Seção de página (Page section) ao site: faixa horizontal com espaçamento próprio. Use quando precisar estruturar páginas. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

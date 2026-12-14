@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "vlibras",
+  "nome_pt": "Widget de Libras",
+  "nome_en": "Libras widget",
+  "tipo": "componente",
+  "categoria": "acessibilidade",
+  "camada": "B",
+  "origem": "banco-lacuna",
+  "sinonimos": [
+    "VLibras",
+    "tradução para Libras"
+  ],
+  "descricao": "Avatar que traduz o texto da página para Libras.",
+  "quando_usar": [
+    "sites públicos e de serviços"
+  ],
+  "prompt_curto": "Adicione Widget de Libras (Libras widget) ao site: avatar que traduz o texto da página para Libras. Use quando precisar sites públicos e de serviços. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "estado-indisponivel",
+  "nome_pt": "Estado indisponível",
+  "nome_en": "Unavailable state",
+  "tipo": "estado",
+  "categoria": "feedback-estados",
+  "camada": "B",
+  "origem": "banco-lacuna",
+  "sinonimos": [
+    "manutenção",
+    "fora do ar"
+  ],
+  "descricao": "Aviso de serviço ou recurso indisponível.",
+  "quando_usar": [
+    "manutenção e quedas"
+  ],
+  "prompt_curto": "Adicione Estado indisponível (Unavailable state) ao site: aviso de serviço ou recurso indisponível. Use quando precisar manutenção e quedas. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

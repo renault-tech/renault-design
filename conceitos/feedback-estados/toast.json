@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "toast",
+  "nome_pt": "Toast",
+  "nome_en": "Toast",
+  "tipo": "componente",
+  "categoria": "feedback-estados",
+  "camada": "B",
+  "origem": "pdf-base",
+  "sinonimos": [
+    "aviso rápido",
+    "notificação temporária"
+  ],
+  "descricao": "Mensagem curta que aparece e some sozinha.",
+  "quando_usar": [
+    "confirmar uma ação sem interromper"
+  ],
+  "prompt_curto": "Adicione Toast (Toast) ao site: mensagem curta que aparece e some sozinha. Use quando precisar confirmar uma ação sem interromper. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14",
+  "parecidos": [
+    {
+      "id": "snackbar",
+      "diferenca": "Toast é um aviso flutuante; o snackbar fica na base e costuma ter ação como desfazer."
+    }
+  ]
+}

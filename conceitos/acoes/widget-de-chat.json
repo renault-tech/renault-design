@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "widget-de-chat",
+  "nome_pt": "Widget de chat",
+  "nome_en": "Chat widget",
+  "tipo": "componente",
+  "categoria": "acoes",
+  "camada": "B",
+  "origem": "pdf-base",
+  "sinonimos": [
+    "chat flutuante",
+    "atendimento"
+  ],
+  "descricao": "Botão flutuante que abre um chat de atendimento.",
+  "quando_usar": [
+    "suporte em tempo real"
+  ],
+  "prompt_curto": "Adicione Widget de chat (Chat widget) ao site: botão flutuante que abre um chat de atendimento. Use quando precisar suporte em tempo real. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14",
+  "especializacaoDe": "botao-flutuante",
+  "parecidos": [
+    {
+      "id": "botao-flutuante",
+      "diferenca": "FAB é a ação principal da tela; o widget de chat abre uma conversa de atendimento."
+    },
+    {
+      "id": "voltar-ao-topo",
+      "diferenca": "O chat abre um painel de conversa; Voltar ao topo apenas rola para o início."
+    }
+  ]
+}

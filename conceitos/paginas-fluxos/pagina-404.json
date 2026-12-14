@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "pagina-404",
+  "nome_pt": "Página 404",
+  "nome_en": "404 page",
+  "tipo": "pagina",
+  "categoria": "paginas-fluxos",
+  "camada": "B",
+  "origem": "pdf-base",
+  "sinonimos": [
+    "página não encontrada",
+    "erro 404"
+  ],
+  "descricao": "Página exibida quando o endereço não existe.",
+  "quando_usar": [
+    "guiar quem chegou a um link quebrado"
+  ],
+  "prompt_curto": "Adicione Página 404 (404 page) ao site: página exibida quando o endereço não existe. Use quando precisar guiar quem chegou a um link quebrado. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

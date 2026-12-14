@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "prova-social",
+  "nome_pt": "Prova social",
+  "nome_en": "Social proof",
+  "tipo": "bloco",
+  "categoria": "marketing",
+  "camada": "B",
+  "origem": "pdf-base",
+  "sinonimos": [
+    "avaliações",
+    "confiança"
+  ],
+  "descricao": "Elementos que mostram que outros usam e aprovam.",
+  "quando_usar": [
+    "aumentar confiança"
+  ],
+  "prompt_curto": "Adicione Prova social (Social proof) ao site: elementos que mostram que outros usam e aprovam. Use quando precisar aumentar confiança. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

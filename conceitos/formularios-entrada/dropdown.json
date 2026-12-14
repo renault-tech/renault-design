@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "dropdown",
+  "nome_pt": "Lista suspensa",
+  "nome_en": "Dropdown / Select",
+  "tipo": "componente",
+  "categoria": "formularios-entrada",
+  "camada": "B",
+  "origem": "pdf-base",
+  "sinonimos": [
+    "select",
+    "caixa de seleção",
+    "combo"
+  ],
+  "descricao": "Lista de opções que abre ao clicar.",
+  "quando_usar": [
+    "escolher uma opção entre várias"
+  ],
+  "prompt_curto": "Adicione Lista suspensa (Dropdown / Select) ao site: lista de opções que abre ao clicar. Use quando precisar escolher uma opção entre várias. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14",
+  "parecidos": [
+    {
+      "id": "combobox",
+      "diferenca": "Dropdown escolhe de uma lista fechada; combobox permite digitar e filtrar."
+    },
+    {
+      "id": "selecao-multipla",
+      "diferenca": "Dropdown escolhe um valor; seleção múltipla aceita vários."
+    }
+  ]
+}

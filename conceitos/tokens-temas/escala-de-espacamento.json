@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "escala-de-espacamento",
+  "nome_pt": "Escala de espaçamento",
+  "nome_en": "Spacing scale",
+  "tipo": "token",
+  "categoria": "tokens-temas",
+  "camada": "B",
+  "origem": "banco-lacuna",
+  "sinonimos": [
+    "margens",
+    "padding"
+  ],
+  "descricao": "Valores fixos de espaçamento reutilizados.",
+  "quando_usar": [
+    "ritmo de layout"
+  ],
+  "prompt_curto": "Adicione Escala de espaçamento (Spacing scale) ao site: valores fixos de espaçamento reutilizados. Use quando precisar ritmo de layout. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

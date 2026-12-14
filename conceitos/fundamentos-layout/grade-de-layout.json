@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "grade-de-layout",
+  "nome_pt": "Grade de layout",
+  "nome_en": "Layout grid",
+  "tipo": "layout",
+  "categoria": "fundamentos-layout",
+  "camada": "B",
+  "origem": "banco-lacuna",
+  "sinonimos": [
+    "grid de colunas",
+    "12 colunas"
+  ],
+  "descricao": "Colunas e espaçamentos que organizam a página.",
+  "quando_usar": [
+    "alinhar conteúdo"
+  ],
+  "prompt_curto": "Adicione Grade de layout (Layout grid) ao site: colunas e espaçamentos que organizam a página. Use quando precisar alinhar conteúdo. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "paleta-de-comandos",
+  "nome_pt": "Paleta de comandos",
+  "nome_en": "Command palette",
+  "tipo": "componente",
+  "categoria": "busca-filtros",
+  "camada": "B",
+  "origem": "pdf-base",
+  "sinonimos": [
+    "command menu",
+    "ctrl k"
+  ],
+  "descricao": "Janela de busca que executa comandos por teclado.",
+  "quando_usar": [
+    "apps com muitas ações"
+  ],
+  "prompt_curto": "Adicione Paleta de comandos (Command palette) ao site: janela de busca que executa comandos por teclado. Use quando precisar apps com muitas ações. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

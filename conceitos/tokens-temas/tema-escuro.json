@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "tema-escuro",
+  "nome_pt": "Tema escuro",
+  "nome_en": "Dark mode",
+  "tipo": "token",
+  "categoria": "tokens-temas",
+  "camada": "B",
+  "origem": "banco-lacuna",
+  "sinonimos": [
+    "dark mode",
+    "modo escuro"
+  ],
+  "descricao": "Conjunto de cores para fundo escuro.",
+  "quando_usar": [
+    "apps usados à noite"
+  ],
+  "prompt_curto": "Adicione Tema escuro (Dark mode) ao site: conjunto de cores para fundo escuro. Use quando precisar apps usados à noite. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

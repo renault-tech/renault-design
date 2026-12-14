@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "checkbox",
+  "nome_pt": "Caixa de seleção",
+  "nome_en": "Checkbox",
+  "tipo": "componente",
+  "categoria": "formularios-entrada",
+  "camada": "B",
+  "origem": "pdf-base",
+  "sinonimos": [
+    "marcar",
+    "check"
+  ],
+  "descricao": "Quadrado que liga ou desliga uma opção independente.",
+  "quando_usar": [
+    "várias opções que podem coexistir"
+  ],
+  "prompt_curto": "Adicione Caixa de seleção (Checkbox) ao site: quadrado que liga ou desliga uma opção independente. Use quando precisar várias opções que podem coexistir. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14",
+  "parecidos": [
+    {
+      "id": "interruptor",
+      "diferenca": "Checkbox é marcado e enviado depois; o interruptor aplica a mudança na hora."
+    }
+  ]
+}

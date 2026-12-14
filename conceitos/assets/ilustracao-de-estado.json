@@ -1,0 +1,21 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "ilustracao-de-estado",
+  "nome_pt": "Ilustração de estado",
+  "nome_en": "State illustration",
+  "tipo": "asset",
+  "categoria": "assets",
+  "camada": "B",
+  "origem": "banco-lacuna",
+  "sinonimos": [
+    "desenho para estado vazio"
+  ],
+  "descricao": "Ilustração leve para estados vazios e erros.",
+  "quando_usar": [
+    "humanizar telas vazias"
+  ],
+  "prompt_curto": "Adicione Ilustração de estado (State illustration) ao site: ilustração leve para estados vazios e erros. Use quando precisar humanizar telas vazias. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

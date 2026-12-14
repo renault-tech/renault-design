@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "pagamento-pix",
+  "nome_pt": "Pagamento por Pix",
+  "nome_en": "Pix payment",
+  "tipo": "fluxo",
+  "categoria": "comercio",
+  "camada": "B",
+  "origem": "banco-lacuna",
+  "sinonimos": [
+    "QR code Pix",
+    "copia e cola"
+  ],
+  "descricao": "Tela com QR code e código copia e cola.",
+  "quando_usar": [
+    "compras no Brasil"
+  ],
+  "prompt_curto": "Adicione Pagamento por Pix (Pix payment) ao site: tela com QR code e código copia e cola. Use quando precisar compras no Brasil. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

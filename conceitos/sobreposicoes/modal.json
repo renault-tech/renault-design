@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "modal",
+  "nome_pt": "Modal",
+  "nome_en": "Modal / Dialog",
+  "tipo": "componente",
+  "categoria": "sobreposicoes",
+  "camada": "B",
+  "origem": "pdf-base",
+  "sinonimos": [
+    "janela modal",
+    "popup",
+    "diálogo"
+  ],
+  "descricao": "Janela sobre a página que exige atenção antes de continuar.",
+  "quando_usar": [
+    "decisão ou formulário curto que bloqueia o fundo"
+  ],
+  "prompt_curto": "Adicione Modal (Modal / Dialog) ao site: janela sobre a página que exige atenção antes de continuar. Use quando precisar decisão ou formulário curto que bloqueia o fundo. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14",
+  "parecidos": [
+    {
+      "id": "dialogo-de-alerta",
+      "diferenca": "Modal é qualquer janela sobre a página; o diálogo de alerta é curto e pede confirmação."
+    },
+    {
+      "id": "bottom-sheet",
+      "diferenca": "Modal fica centralizado; o painel inferior sobe da base e é típico de celular."
+    }
+  ]
+}

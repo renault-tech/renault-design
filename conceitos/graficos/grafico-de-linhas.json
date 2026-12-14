@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "grafico-de-linhas",
+  "nome_pt": "Gráfico de linhas",
+  "nome_en": "Line chart",
+  "tipo": "componente",
+  "categoria": "graficos",
+  "camada": "B",
+  "origem": "banco-lacuna",
+  "sinonimos": [
+    "série temporal",
+    "tendência"
+  ],
+  "descricao": "Linha que mostra evolução ao longo do tempo.",
+  "quando_usar": [
+    "tendências"
+  ],
+  "prompt_curto": "Adicione Gráfico de linhas (Line chart) ao site: linha que mostra evolução ao longo do tempo. Use quando precisar tendências. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

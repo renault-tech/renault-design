@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "faixa-de-numeros",
+  "nome_pt": "Faixa de números",
+  "nome_en": "Stats section",
+  "tipo": "bloco",
+  "categoria": "marketing",
+  "camada": "B",
+  "origem": "pdf-base",
+  "sinonimos": [
+    "métricas",
+    "números de impacto"
+  ],
+  "descricao": "Faixa com números grandes de resultados.",
+  "quando_usar": [
+    "dar escala e credibilidade"
+  ],
+  "prompt_curto": "Adicione Faixa de números (Stats section) ao site: faixa com números grandes de resultados. Use quando precisar dar escala e credibilidade. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

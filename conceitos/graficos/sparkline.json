@@ -1,0 +1,21 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "sparkline",
+  "nome_pt": "Minigráfico",
+  "nome_en": "Sparkline",
+  "tipo": "componente",
+  "categoria": "graficos",
+  "camada": "B",
+  "origem": "banco-lacuna",
+  "sinonimos": [
+    "gráfico em linha pequeno"
+  ],
+  "descricao": "Gráfico minúsculo embutido em texto ou tabela.",
+  "quando_usar": [
+    "tendência dentro de cards e linhas"
+  ],
+  "prompt_curto": "Adicione Minigráfico (Sparkline) ao site: gráfico minúsculo embutido em texto ou tabela. Use quando precisar tendência dentro de cards e linhas. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

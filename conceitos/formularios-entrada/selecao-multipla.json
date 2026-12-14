@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "selecao-multipla",
+  "nome_pt": "Seleção múltipla",
+  "nome_en": "Multi-select",
+  "tipo": "componente",
+  "categoria": "formularios-entrada",
+  "camada": "B",
+  "origem": "pdf-base",
+  "sinonimos": [
+    "vários itens",
+    "multiselect"
+  ],
+  "descricao": "Lista que permite marcar várias opções.",
+  "quando_usar": [
+    "escolher vários itens de uma lista"
+  ],
+  "prompt_curto": "Adicione Seleção múltipla (Multi-select) ao site: lista que permite marcar várias opções. Use quando precisar escolher vários itens de uma lista. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14",
+  "parecidos": [
+    {
+      "id": "dropdown",
+      "diferenca": "Dropdown escolhe um valor; seleção múltipla aceita vários."
+    }
+  ]
+}

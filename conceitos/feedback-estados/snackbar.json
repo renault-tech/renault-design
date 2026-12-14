@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "snackbar",
+  "nome_pt": "Snackbar",
+  "nome_en": "Snackbar",
+  "tipo": "componente",
+  "categoria": "feedback-estados",
+  "camada": "B",
+  "origem": "pdf-base",
+  "sinonimos": [
+    "barra de aviso inferior"
+  ],
+  "descricao": "Faixa curta na base da tela, com ação opcional como desfazer.",
+  "quando_usar": [
+    "confirmar com opção de desfazer"
+  ],
+  "prompt_curto": "Adicione Snackbar (Snackbar) ao site: faixa curta na base da tela, com ação opcional como desfazer. Use quando precisar confirmar com opção de desfazer. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14",
+  "especializacaoDe": "toast",
+  "parecidos": [
+    {
+      "id": "toast",
+      "diferenca": "Toast é um aviso flutuante; o snackbar fica na base e costuma ter ação como desfazer."
+    }
+  ]
+}

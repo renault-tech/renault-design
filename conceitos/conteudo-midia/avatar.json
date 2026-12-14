@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "avatar",
+  "nome_pt": "Avatar",
+  "nome_en": "Avatar",
+  "tipo": "componente",
+  "categoria": "conteudo-midia",
+  "camada": "B",
+  "origem": "pdf-base",
+  "sinonimos": [
+    "foto de perfil",
+    "iniciais"
+  ],
+  "descricao": "Imagem ou iniciais que representam uma pessoa.",
+  "quando_usar": [
+    "identificar usuários"
+  ],
+  "prompt_curto": "Adicione Avatar (Avatar) ao site: imagem ou iniciais que representam uma pessoa. Use quando precisar identificar usuários. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

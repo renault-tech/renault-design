@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "badge",
+  "nome_pt": "Selo",
+  "nome_en": "Badge",
+  "tipo": "componente",
+  "categoria": "conteudo-midia",
+  "camada": "B",
+  "origem": "pdf-base",
+  "sinonimos": [
+    "contador",
+    "indicador"
+  ],
+  "descricao": "Marca pequena com número ou status sobre outro elemento.",
+  "quando_usar": [
+    "contagem de notificações e status"
+  ],
+  "prompt_curto": "Adicione Selo (Badge) ao site: marca pequena com número ou status sobre outro elemento. Use quando precisar contagem de notificações e status. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

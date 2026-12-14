@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "contador",
+  "nome_pt": "Contador numérico",
+  "nome_en": "Stepper input / Quantity",
+  "tipo": "componente",
+  "categoria": "formularios-entrada",
+  "camada": "B",
+  "origem": "pdf-base",
+  "sinonimos": [
+    "quantidade",
+    "mais e menos"
+  ],
+  "descricao": "Campo com botões de mais e menos para quantidades.",
+  "quando_usar": [
+    "quantidade de itens"
+  ],
+  "prompt_curto": "Adicione Contador numérico (Stepper input / Quantity) ao site: campo com botões de mais e menos para quantidades. Use quando precisar quantidade de itens. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

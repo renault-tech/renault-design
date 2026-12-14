@@ -1,0 +1,21 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "recuperacao-de-senha",
+  "nome_pt": "Recuperação de senha",
+  "nome_en": "Password reset",
+  "tipo": "fluxo",
+  "categoria": "autenticacao-conta",
+  "camada": "B",
+  "origem": "banco-lacuna",
+  "sinonimos": [
+    "esqueci a senha"
+  ],
+  "descricao": "Fluxo para criar nova senha por e-mail ou SMS.",
+  "quando_usar": [
+    "todo login com senha"
+  ],
+  "prompt_curto": "Adicione Recuperação de senha (Password reset) ao site: fluxo para criar nova senha por e-mail ou SMS. Use quando precisar todo login com senha. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

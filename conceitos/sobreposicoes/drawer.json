@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "drawer",
+  "nome_pt": "Gaveta lateral",
+  "nome_en": "Drawer",
+  "tipo": "componente",
+  "categoria": "sobreposicoes",
+  "camada": "B",
+  "origem": "pdf-base",
+  "sinonimos": [
+    "painel deslizante",
+    "off-canvas"
+  ],
+  "descricao": "Painel que desliza da lateral por cima da página.",
+  "quando_usar": [
+    "menus e filtros em tela pequena"
+  ],
+  "prompt_curto": "Adicione Gaveta lateral (Drawer) ao site: painel que desliza da lateral por cima da página. Use quando precisar menus e filtros em tela pequena. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14",
+  "parecidos": [
+    {
+      "id": "painel-lateral-fixo",
+      "diferenca": "A gaveta cobre a página e fecha; o painel lateral fixo divide a tela e fica aberto."
+    }
+  ]
+}

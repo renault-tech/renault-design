@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "mapa",
+  "nome_pt": "Mapa",
+  "nome_en": "Map",
+  "tipo": "componente",
+  "categoria": "conteudo-midia",
+  "camada": "B",
+  "origem": "pdf-base",
+  "sinonimos": [
+    "localização",
+    "mapa interativo"
+  ],
+  "descricao": "Mapa com marcadores e zoom.",
+  "quando_usar": [
+    "lojas e endereços"
+  ],
+  "prompt_curto": "Adicione Mapa (Map) ao site: mapa com marcadores e zoom. Use quando precisar lojas e endereços. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

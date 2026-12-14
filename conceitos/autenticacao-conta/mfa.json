@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "mfa",
+  "nome_pt": "Verificação em duas etapas",
+  "nome_en": "Multi-factor authentication",
+  "tipo": "fluxo",
+  "categoria": "autenticacao-conta",
+  "camada": "B",
+  "origem": "banco-lacuna",
+  "sinonimos": [
+    "2FA",
+    "MFA"
+  ],
+  "descricao": "Segundo fator além da senha para entrar.",
+  "quando_usar": [
+    "contas sensíveis"
+  ],
+  "prompt_curto": "Adicione Verificação em duas etapas (Multi-factor authentication) ao site: segundo fator além da senha para entrar. Use quando precisar contas sensíveis. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14",
+  "parecidos": [
+    {
+      "id": "passkey",
+      "diferenca": "Passkey substitui a senha; MFA adiciona um segundo fator à senha."
+    }
+  ]
+}

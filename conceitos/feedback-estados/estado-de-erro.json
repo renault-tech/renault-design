@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "estado-de-erro",
+  "nome_pt": "Estado de erro",
+  "nome_en": "Error state",
+  "tipo": "estado",
+  "categoria": "feedback-estados",
+  "camada": "B",
+  "origem": "banco-lacuna",
+  "sinonimos": [
+    "mensagem de falha",
+    "algo deu errado"
+  ],
+  "descricao": "Tela ou área que explica uma falha e como tentar de novo.",
+  "quando_usar": [
+    "falhas de carregamento"
+  ],
+  "prompt_curto": "Adicione Estado de erro (Error state) ao site: tela ou área que explica uma falha e como tentar de novo. Use quando precisar falhas de carregamento. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14",
+  "parecidos": [
+    {
+      "id": "estado-vazio",
+      "diferenca": "Estado vazio não tem dados ainda; o de erro é uma falha ao carregar."
+    }
+  ]
+}

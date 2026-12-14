@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "campo-de-busca",
+  "nome_pt": "Campo de busca",
+  "nome_en": "Search field",
+  "tipo": "componente",
+  "categoria": "busca-filtros",
+  "camada": "B",
+  "origem": "pdf-base",
+  "sinonimos": [
+    "barra de pesquisa",
+    "search"
+  ],
+  "descricao": "Campo para digitar termos e buscar conteúdo.",
+  "quando_usar": [
+    "encontrar itens em sites e apps"
+  ],
+  "prompt_curto": "Adicione Campo de busca (Search field) ao site: campo para digitar termos e buscar conteúdo. Use quando precisar encontrar itens em sites e apps. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

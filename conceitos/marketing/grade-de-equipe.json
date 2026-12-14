@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "grade-de-equipe",
+  "nome_pt": "Grade de equipe",
+  "nome_en": "Team grid",
+  "tipo": "bloco",
+  "categoria": "marketing",
+  "camada": "B",
+  "origem": "pdf-base",
+  "sinonimos": [
+    "nossa equipe",
+    "pessoas"
+  ],
+  "descricao": "Cards com foto, nome e cargo.",
+  "quando_usar": [
+    "apresentar pessoas"
+  ],
+  "prompt_curto": "Adicione Grade de equipe (Team grid) ao site: cards com foto, nome e cargo. Use quando precisar apresentar pessoas. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

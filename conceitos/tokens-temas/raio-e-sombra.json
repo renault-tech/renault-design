@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "raio-e-sombra",
+  "nome_pt": "Raio e sombra",
+  "nome_en": "Radius and elevation",
+  "tipo": "token",
+  "categoria": "tokens-temas",
+  "camada": "B",
+  "origem": "banco-lacuna",
+  "sinonimos": [
+    "bordas arredondadas",
+    "elevação"
+  ],
+  "descricao": "Valores de arredondamento e profundidade.",
+  "quando_usar": [
+    "dar identidade aos componentes"
+  ],
+  "prompt_curto": "Adicione Raio e sombra (Radius and elevation) ao site: valores de arredondamento e profundidade. Use quando precisar dar identidade aos componentes. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

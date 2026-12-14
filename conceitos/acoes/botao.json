@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "botao",
+  "nome_pt": "Botão",
+  "nome_en": "Button",
+  "tipo": "componente",
+  "categoria": "acoes",
+  "camada": "B",
+  "origem": "pdf-base",
+  "sinonimos": [
+    "button",
+    "CTA"
+  ],
+  "descricao": "Elemento clicável que dispara uma ação.",
+  "quando_usar": [
+    "qualquer ação do usuário"
+  ],
+  "prompt_curto": "Adicione Botão (Button) ao site: elemento clicável que dispara uma ação. Use quando precisar qualquer ação do usuário. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

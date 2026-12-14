@@ -1,0 +1,21 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "armadilha-de-foco",
+  "nome_pt": "Contenção de foco",
+  "nome_en": "Focus trap",
+  "tipo": "padrao",
+  "categoria": "acessibilidade",
+  "camada": "B",
+  "origem": "banco-lacuna",
+  "sinonimos": [
+    "foco preso no modal"
+  ],
+  "descricao": "Mantém o foco dentro de um modal aberto.",
+  "quando_usar": [
+    "modais e gavetas"
+  ],
+  "prompt_curto": "Adicione Contenção de foco (Focus trap) ao site: mantém o foco dentro de um modal aberto. Use quando precisar modais e gavetas. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

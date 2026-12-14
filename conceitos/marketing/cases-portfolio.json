@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "cases-portfolio",
+  "nome_pt": "Cases / Portfólio",
+  "nome_en": "Case studies",
+  "tipo": "bloco",
+  "categoria": "marketing",
+  "camada": "B",
+  "origem": "pdf-base",
+  "sinonimos": [
+    "projetos",
+    "trabalhos"
+  ],
+  "descricao": "Cards de projetos com resultado.",
+  "quando_usar": [
+    "mostrar trabalhos"
+  ],
+  "prompt_curto": "Adicione Cases / Portfólio (Case studies) ao site: cards de projetos com resultado. Use quando precisar mostrar trabalhos. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14"
+}

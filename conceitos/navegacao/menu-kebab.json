@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "atlas.registro/1",
+  "id": "menu-kebab",
+  "nome_pt": "Menu de três pontos",
+  "nome_en": "Kebab menu",
+  "tipo": "componente",
+  "categoria": "navegacao",
+  "camada": "B",
+  "origem": "pdf-base",
+  "sinonimos": [
+    "três pontinhos",
+    "mais opções"
+  ],
+  "descricao": "Ícone de três pontos que abre ações de um item.",
+  "quando_usar": [
+    "ações secundárias de cada linha ou card"
+  ],
+  "prompt_curto": "Adicione Menu de três pontos (Kebab menu) ao site: ícone de três pontos que abre ações de um item. Use quando precisar ações secundárias de cada linha ou card. Inclua estados, comportamento no celular e acessibilidade por teclado.",
+  "fontes": [],
+  "status_editorial": "rascunho",
+  "atualizado_em": "2026-12-14",
+  "parecidos": [
+    {
+      "id": "menu-hamburguer",
+      "diferenca": "O kebab abre ações de um item; o hambúrguer abre a navegação do site."
+    }
+  ]
+}
